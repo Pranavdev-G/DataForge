@@ -1,0 +1,105 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: dataforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dataforge_user
+      POSTGRES_PASSWORD: dataforge_password
+      POSTGRES_DB: dataforge_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dataforge_user -d dataforge_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: dataforge-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dataforge-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - DATABASE_URL=postgresql://dataforge_user:dataforge_password@postgres:5432/dataforge_db
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - SECRET_KEY=dataforge-secret-production-key-2025
+      - JWT_SECRET_KEY=dataforge-jwt-production-key-2025
+      - UPLOAD_DIRECTORY=/app/data/raw
+      - PROCESSED_DIRECTORY=/app/data/processed
+      - REPORTS_DIRECTORY=/app/reports
+      - TEMP_DIRECTORY=/app/data/temporary
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    command: python run.py
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: dataforge-worker
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - DATABASE_URL=postgresql://dataforge_user:dataforge_password@postgres:5432/dataforge_db
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - SECRET_KEY=dataforge-secret-production-key-2025
+      - JWT_SECRET_KEY=dataforge-jwt-production-key-2025
+      - UPLOAD_DIRECTORY=/app/data/raw
+      - PROCESSED_DIRECTORY=/app/data/processed
+      - REPORTS_DIRECTORY=/app/reports
+      - TEMP_DIRECTORY=/app/data/temporary
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    command: celery -A app.celery_app worker --loglevel=info --concurrency=4
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: dataforge-web
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  redis_data:

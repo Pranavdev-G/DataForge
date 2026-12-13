@@ -1,0 +1,1 @@
+creating a project named DataForge which involves collecting, cleaning, visualizing, and analyzing data.
