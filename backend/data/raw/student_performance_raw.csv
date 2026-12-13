@@ -1,0 +1,511 @@
+student_id,gender,study_hours_weekly,attendance_percentage,previous_gpa,parent_education,final_exam_score,passed
+STU_1000,Female,17.5,96.1,3.9,,100.0,1
+STU_1001,Female,14.3,100.0,3.66,High School,98.5,1
+STU_1002,female,,68.2,3.23,Master,89.9,1
+STU_1003,Male,22.6,91.8,2.88,,100.0,1
+STU_1004,Male,13.8,77.2,,Some College,89.0,1
+STU_1005,Male,,79.2,3.4,Master,145.0,1
+STU_1006,Female,22.9,77.9,3.65,High School,100.0,1
+STU_1007,F,18.8,74.6,3.52,Bachelor,100.0,1
+STU_1008,Female,12.7,85.6,3.72,Master,92.3,1
+STU_1009,F,17.7,75.0,2.93,Bachelor,98.3,1
+STU_1010,M,12.7,88.2,3.86,Bachelor,89.5,1
+STU_1011,Female,12.7,84.4,3.3,Bachelor,87.3,1
+STU_1012,Female,85.0,82.1,,High School,97.6,1
+STU_1013,Female,5.4,74.1,2.86,High School,56.9,0
+STU_1014,Male,6.4,78.1,4.0,Bachelor,77.0,1
+STU_1015,Male,12.2,94.1,3.3,Doctorate,90.4,1
+STU_1016,F,9.9,91.0,2.87,Some College,87.2,1
+STU_1017,F,16.6,73.3,,High School,92.0,1
+STU_1018,Female,10.5,86.2,,Doctorate,77.8,1
+STU_1019,F,7.9,94.0,3.41,,89.7,1
+STU_1020,Male,22.3,65.0,3.46,,100.0,1
+STU_1021,F,,91.5,2.91,Bachelor,92.8,1
+STU_1022,M,15.3,77.0,3.19,Doctorate,89.1,1
+STU_1023,Male,7.9,91.8,4.0,Doctorate,82.3,1
+STU_1024,M,12.3,75.8,4.0,Doctorate,87.9,1
+STU_1025,F,15.6,63.3,3.42,Bachelor,91.4,1
+STU_1026,female,9.2,65.5,3.22,Bachelor,79.7,1
+STU_1027,Female,16.9,85.6,3.26,High School,100.0,1
+STU_1028,Male,,88.1,3.51,High School,87.8,1
+STU_1029,M,13.5,74.1,2.69,Doctorate,76.4,1
+STU_1030,female,12.0,92.7,3.07,Bachelor,88.6,1
+STU_1031,female,24.3,65.1,2.37,Bachelor,91.4,1
+STU_1032,Male,,84.2,3.4,Some College,95.0,1
+STU_1033,Male,9.7,70.5,3.52,Doctorate,77.1,1
+STU_1034,female,19.1,77.2,2.96,High School,94.7,1
+STU_1035,Female,,85.6,3.99,Some College,79.4,1
+STU_1036,Female,16.0,74.7,2.59,Bachelor,87.9,1
+STU_1037,M,5.2,80.4,2.47,High School,61.2,1
+STU_1038,Female,8.4,97.1,3.31,Doctorate,79.1,1
+STU_1039,female,16.0,78.1,3.72,Bachelor,84.7,1
+STU_1040,female,18.7,95.0,4.0,Doctorate,100.0,1
+STU_1041,F,15.9,71.4,2.97,Some College,94.4,1
+STU_1042,female,14.4,91.4,3.74,Some College,100.0,1
+STU_1043,Female,,100.0,3.18,Some College,93.3,1
+STU_1044,M,7.6,55.3,,Master,61.3,1
+STU_1045,F,11.4,75.4,,Doctorate,86.2,1
+STU_1046,Female,12.7,91.9,3.53,Some College,88.9,1
+STU_1047,M,20.3,82.6,2.41,Some College,98.2,1
+STU_1048,Female,,89.5,3.94,Doctorate,100.0,1
+STU_1049,F,6.2,77.8,3.89,Some College,80.8,1
+STU_1050,female,16.6,86.0,2.89,Doctorate,93.6,1
+STU_1051,F,13.1,83.1,,Bachelor,88.4,1
+STU_1052,female,11.6,99.0,3.45,Doctorate,89.2,1
+STU_1053,F,18.1,88.1,3.33,,98.4,1
+STU_1054,Male,20.2,89.1,2.92,Master,100.0,1
+STU_1055,Female,19.7,80.1,2.86,,99.7,1
+STU_1056,Female,10.8,79.1,3.19,Master,84.6,1
+STU_1057,Male,,79.8,3.79,Some College,88.7,1
+STU_1058,female,16.7,89.7,3.47,Doctorate,100.0,1
+STU_1059,Female,19.9,79.9,3.01,,98.7,1
+STU_1060,Male,12.6,88.5,3.59,Master,91.8,1
+STU_1061,Female,14.1,100.0,1.78,,82.3,1
+STU_1062,M,9.5,95.5,3.77,High School,79.6,1
+STU_1063,female,9.0,81.1,,Master,74.4,1
+STU_1064,M,19.1,99.4,3.02,Bachelor,100.0,1
+STU_1065,female,21.8,80.1,2.64,Master,100.0,1
+STU_1066,Male,14.6,60.5,2.55,Master,77.0,1
+STU_1067,female,20.0,72.9,3.78,Master,100.0,1
+STU_1068,female,16.8,62.6,2.97,Some College,79.5,1
+STU_1069,Male,11.8,80.8,3.37,High School,83.1,1
+STU_1070,female,16.8,85.2,3.18,,99.7,1
+STU_1071,Female,,100.0,3.44,Bachelor,100.0,1
+STU_1072,F,14.8,88.9,3.24,Bachelor,95.2,1
+STU_1073,Male,22.8,82.4,2.56,Doctorate,98.2,1
+STU_1074,F,,95.0,3.7,Bachelor,73.6,1
+STU_1075,Male,19.1,58.5,2.95,Bachelor,88.9,1
+STU_1076,Male,,87.8,2.42,High School,81.9,1
+STU_1077,M,13.5,94.3,2.99,,96.0,1
+STU_1078,M,15.5,67.3,3.95,Doctorate,89.7,1
+STU_1079,female,5.1,98.7,3.63,Master,76.5,1
+STU_1080,F,13.9,89.1,3.03,Some College,91.3,1
+STU_1081,Male,16.8,80.0,3.03,Doctorate,97.8,1
+STU_1082,female,22.4,92.6,,Doctorate,100.0,1
+STU_1083,Female,12.4,100.0,4.0,High School,99.5,1
+STU_1084,Male,11.0,87.2,3.39,Bachelor,87.9,1
+STU_1085,Female,12.5,88.0,3.42,Doctorate,92.8,1
+STU_1086,female,19.6,79.5,3.72,Doctorate,100.0,1
+STU_1087,M,16.6,74.8,3.32,Some College,91.5,1
+STU_1088,female,12.4,95.0,3.07,High School,86.5,1
+STU_1089,Female,17.6,74.7,,Some College,93.7,1
+STU_1090,Male,,85.9,3.16,Doctorate,89.5,1
+STU_1091,F,19.8,79.3,3.18,Doctorate,89.0,1
+STU_1092,female,11.5,90.7,3.56,High School,91.8,1
+STU_1093,Male,13.4,89.0,,Master,94.5,1
+STU_1094,M,13.0,97.5,3.57,Master,86.7,1
+STU_1095,M,7.7,78.9,3.16,Doctorate,69.7,1
+STU_1096,M,16.5,81.8,3.24,,97.4,1
+STU_1097,Male,16.3,73.3,2.2,Some College,91.0,1
+STU_1098,female,15.0,79.7,3.66,Some College,94.2,1
+STU_1099,Male,13.8,89.5,3.37,Some College,90.2,1
+STU_1100,Male,7.9,94.1,3.7,Bachelor,83.9,1
+STU_1101,F,12.9,73.9,1.75,Doctorate,77.4,1
+STU_1102,F,13.3,95.4,4.0,Bachelor,96.8,1
+STU_1103,female,,100.0,3.13,,86.0,1
+STU_1104,F,14.2,90.0,3.75,Doctorate,95.3,1
+STU_1105,M,17.0,100.0,2.68,Doctorate,95.0,1
+STU_1106,F,24.4,75.7,3.51,High School,100.0,1
+STU_1107,M,15.9,70.1,2.67,Doctorate,90.9,1
+STU_1108,female,16.3,63.7,2.89,Master,85.8,1
+STU_1109,Male,14.6,100.0,4.0,Doctorate,100.0,1
+STU_1110,Male,5.4,92.9,3.1,Bachelor,72.7,1
+STU_1111,F,14.9,84.3,,Doctorate,86.7,1
+STU_1112,M,,88.4,3.64,Bachelor,100.0,1
+STU_1113,Female,27.3,71.5,3.45,Some College,100.0,1
+STU_1114,Female,14.0,100.0,3.28,Some College,96.3,1
+STU_1115,Female,16.5,86.6,3.38,High School,100.0,1
+STU_1116,Male,14.8,86.3,4.0,Doctorate,100.0,1
+STU_1117,Male,,93.7,3.17,Some College,80.1,1
+STU_1118,M,,90.8,3.3,Some College,100.0,1
+STU_1119,F,,87.7,3.73,High School,100.0,1
+STU_1120,Female,19.0,75.5,3.75,High School,100.0,1
+STU_1121,M,,90.7,3.79,Doctorate,83.9,1
+STU_1122,M,22.0,100.0,3.52,Bachelor,100.0,1
+STU_1123,F,8.0,100.0,2.63,Doctorate,76.0,1
+STU_1124,M,17.9,100.0,4.0,Bachelor,100.0,1
+STU_1125,F,26.0,78.9,2.63,High School,100.0,1
+STU_1126,female,10.0,73.1,3.35,Master,76.3,1
+STU_1127,F,12.2,83.5,2.82,Doctorate,87.9,1
+STU_1128,Female,,85.7,3.17,Master,94.0,1
+STU_1129,Female,12.5,98.1,3.36,Bachelor,97.0,1
+STU_1130,F,7.2,64.7,3.36,,70.5,1
+STU_1131,female,15.3,100.0,3.41,Master,97.6,1
+STU_1132,female,9.7,83.1,4.0,Master,84.0,1
+STU_1133,Female,17.4,79.9,3.43,Doctorate,100.0,1
+STU_1134,female,10.4,72.9,3.08,Master,75.3,1
+STU_1135,M,22.7,65.1,3.68,Doctorate,100.0,1
+STU_1136,Male,11.1,94.9,3.79,Master,88.9,1
+STU_1137,M,13.4,85.9,2.59,High School,86.3,1
+STU_1138,Female,19.1,69.5,3.5,Doctorate,100.0,1
+STU_1139,female,8.8,69.5,3.55,High School,71.3,1
+STU_1140,F,16.1,81.0,3.05,Some College,92.3,1
+STU_1141,Male,21.5,100.0,3.89,High School,100.0,1
+STU_1142,F,7.0,81.9,3.12,,72.8,1
+STU_1143,Female,,67.0,3.26,Bachelor,89.7,1
+STU_1144,female,16.3,82.1,3.11,High School,89.3,1
+STU_1145,F,18.9,81.7,3.21,High School,100.0,1
+STU_1146,F,,52.6,2.65,High School,60.9,1
+STU_1147,Male,8.4,84.3,2.48,Bachelor,76.0,1
+STU_1148,Male,17.6,82.2,4.0,Bachelor,100.0,1
+STU_1149,female,16.5,93.4,2.78,High School,100.0,1
+STU_1150,Male,16.3,100.0,2.7,Some College,99.8,1
+STU_1151,F,16.7,98.5,2.12,Bachelor,94.4,1
+STU_1152,F,11.6,81.8,2.88,Bachelor,82.1,1
+STU_1153,Female,,71.7,,Bachelor,83.2,1
+STU_1154,F,16.5,100.0,4.0,Doctorate,100.0,1
+STU_1155,female,11.4,85.7,3.7,High School,87.8,1
+STU_1156,M,24.3,85.2,,Some College,100.0,1
+STU_1157,Female,17.4,84.7,4.0,Bachelor,100.0,1
+STU_1158,Female,9.0,87.4,,Doctorate,80.3,1
+STU_1159,female,18.3,83.3,3.04,Master,100.0,1
+STU_1160,female,10.1,78.1,1.95,Master,74.3,1
+STU_1161,Male,18.9,78.4,4.0,Bachelor,100.0,1
+STU_1162,Female,20.8,84.6,2.51,Some College,91.2,1
+STU_1163,Male,10.9,78.5,2.38,,72.0,1
+STU_1164,F,19.8,76.4,3.71,High School,100.0,1
+STU_1165,Female,17.1,86.3,4.0,Bachelor,100.0,1
+STU_1166,Female,19.1,81.9,3.89,Master,100.0,1
+STU_1167,M,24.5,100.0,3.48,High School,100.0,1
+STU_1168,Female,13.8,53.2,3.5,Some College,83.0,1
+STU_1169,F,11.2,98.1,,High School,95.1,1
+STU_1170,Male,,100.0,3.58,Master,91.0,1
+STU_1171,Male,10.9,60.1,3.34,Some College,73.3,1
+STU_1172,M,14.6,80.9,,Doctorate,88.9,1
+STU_1173,F,16.7,80.5,3.17,Doctorate,90.6,1
+STU_1174,Male,16.4,68.1,2.82,Bachelor,92.3,1
+STU_1175,female,19.1,75.7,3.06,High School,95.5,1
+STU_1176,F,15.1,71.7,2.35,Some College,85.6,1
+STU_1177,F,22.3,100.0,3.15,Bachelor,100.0,1
+STU_1178,M,13.7,96.2,2.71,High School,94.3,1
+STU_1179,Male,28.6,100.0,,Master,100.0,1
+STU_1180,F,18.1,93.7,3.29,Some College,100.0,1
+STU_1181,Male,10.7,71.5,3.9,High School,83.2,1
+STU_1182,female,9.6,78.7,3.66,Some College,78.3,1
+STU_1183,M,17.4,90.9,2.41,,95.2,1
+STU_1184,female,13.9,70.3,2.71,Master,75.7,1
+STU_1185,M,18.6,93.6,3.67,Some College,100.0,1
+STU_1186,F,17.4,82.1,2.71,,90.9,1
+STU_1187,M,14.6,80.5,3.09,Master,89.8,1
+STU_1188,Female,10.8,93.5,3.48,High School,90.1,1
+STU_1189,Male,7.4,90.3,,Some College,73.1,1
+STU_1190,Male,12.8,80.7,3.25,Master,88.8,1
+STU_1191,Female,19.3,98.9,2.53,,100.0,1
+STU_1192,female,16.1,72.0,2.9,Doctorate,90.9,1
+STU_1193,Female,8.8,92.4,3.36,Doctorate,77.8,1
+STU_1194,F,15.9,92.1,2.4,High School,91.5,1
+STU_1195,F,16.9,81.3,3.42,Doctorate,100.0,1
+STU_1196,Male,10.6,88.9,3.19,Master,80.4,1
+STU_1197,F,,70.0,3.48,Doctorate,87.9,1
+STU_1198,Male,15.3,96.1,3.31,Bachelor,100.0,1
+STU_1199,Female,9.3,82.8,3.88,Doctorate,85.3,1
+STU_1200,Female,16.8,78.7,3.26,Bachelor,95.9,1
+STU_1201,Female,17.8,97.6,2.99,Some College,100.0,1
+STU_1202,Male,20.4,76.5,3.26,Master,100.0,1
+STU_1203,Female,,68.1,3.47,Some College,100.0,1
+STU_1204,Female,8.1,66.3,3.22,,71.7,1
+STU_1205,female,10.3,92.3,3.22,,84.4,1
+STU_1206,Female,17.6,69.6,2.85,Doctorate,92.1,1
+STU_1207,F,17.6,100.0,2.87,Doctorate,100.0,1
+STU_1208,Male,17.6,60.0,,Some College,82.2,1
+STU_1209,female,34.3,100.0,4.0,Master,100.0,1
+STU_1210,M,17.9,87.5,2.58,Master,99.4,1
+STU_1211,Male,20.7,83.8,2.85,Bachelor,100.0,1
+STU_1212,F,19.8,78.5,2.84,High School,89.0,1
+STU_1213,Male,18.3,89.8,3.65,Master,100.0,1
+STU_1214,F,13.4,84.5,3.05,Doctorate,85.5,1
+STU_1215,F,18.8,98.2,3.82,Bachelor,100.0,1
+STU_1216,M,11.1,86.4,2.86,Doctorate,83.2,1
+STU_1217,Male,13.8,86.8,3.34,Some College,92.6,1
+STU_1218,M,12.6,80.6,2.78,Some College,85.0,1
+STU_1219,M,15.4,84.3,4.0,Doctorate,97.9,1
+STU_1220,Male,26.6,88.7,2.61,Master,100.0,1
+STU_1221,Female,5.7,64.5,3.35,High School,64.1,1
+STU_1222,Female,18.4,68.8,3.52,Doctorate,99.1,1
+STU_1223,M,,93.9,3.41,Master,82.5,1
+STU_1224,female,12.6,87.1,3.11,Bachelor,83.7,1
+STU_1225,M,,82.8,3.14,Doctorate,100.0,1
+STU_1226,M,15.3,85.2,3.22,Bachelor,91.4,1
+STU_1227,M,9.6,89.2,3.13,Master,85.1,1
+STU_1228,Female,11.4,78.5,3.68,,87.4,1
+STU_1229,Female,18.4,75.7,4.0,Master,100.0,1
+STU_1230,Female,11.3,87.4,2.92,Master,82.3,1
+STU_1231,M,16.1,73.3,2.52,Some College,83.5,1
+STU_1232,female,15.2,89.9,3.16,Master,94.6,1
+STU_1233,Female,11.7,64.6,4.0,Some College,82.4,1
+STU_1234,Male,25.7,97.3,2.8,High School,100.0,1
+STU_1235,Male,18.2,90.7,4.0,Some College,100.0,1
+STU_1236,Male,4.9,88.1,4.0,Bachelor,73.8,1
+STU_1237,F,15.9,96.8,2.92,High School,92.8,1
+STU_1238,M,11.7,100.0,3.48,,97.4,1
+STU_1239,Male,,97.2,4.0,Doctorate,100.0,1
+STU_1240,M,11.0,62.9,3.01,Doctorate,73.0,1
+STU_1241,Male,,69.6,3.1,Some College,83.6,1
+STU_1242,female,17.5,77.5,2.91,Bachelor,93.1,1
+STU_1243,M,19.3,85.3,2.69,Doctorate,100.0,1
+STU_1244,Male,9.0,91.2,2.88,Doctorate,75.6,1
+STU_1245,Female,13.3,76.3,,Doctorate,81.5,1
+STU_1246,M,12.6,87.2,3.22,High School,92.3,1
+STU_1247,F,11.7,75.9,2.82,,80.7,1
+STU_1248,Female,23.8,77.7,3.32,Master,100.0,1
+STU_1249,Female,,68.1,,Bachelor,88.0,1
+STU_1250,F,8.7,73.9,3.37,Doctorate,64.8,1
+STU_1251,Female,19.6,68.8,3.62,Bachelor,100.0,1
+STU_1252,Female,25.6,73.3,2.2,Master,100.0,1
+STU_1253,Male,,97.6,3.39,Some College,100.0,1
+STU_1254,Male,7.4,73.6,3.81,Master,78.2,1
+STU_1255,M,,100.0,2.6,Doctorate,94.0,1
+STU_1256,M,21.3,90.9,4.0,,100.0,1
+STU_1257,M,11.5,87.2,,Some College,91.3,1
+STU_1258,Male,17.2,74.7,2.85,Master,97.0,1
+STU_1259,M,18.9,93.4,3.17,Doctorate,100.0,1
+STU_1260,Female,10.4,78.1,3.48,Some College,88.5,1
+STU_1261,Male,14.7,86.5,3.24,Master,95.8,1
+STU_1262,M,-1.2,100.0,3.47,Master,65.4,1
+STU_1263,Female,9.9,83.8,2.74,Doctorate,70.8,1
+STU_1264,M,13.7,98.8,3.28,Master,94.9,1
+STU_1265,female,8.8,76.6,2.49,Master,66.5,1
+STU_1266,M,23.2,84.6,3.14,Master,100.0,1
+STU_1267,female,7.8,100.0,2.75,Bachelor,78.5,1
+STU_1268,M,12.8,77.5,2.83,High School,82.3,1
+STU_1269,F,,100.0,3.82,Bachelor,100.0,1
+STU_1270,M,22.2,93.5,3.75,Master,100.0,1
+STU_1271,Male,7.8,78.3,3.5,High School,83.3,1
+STU_1272,Male,20.8,92.6,2.65,Some College,100.0,1
+STU_1273,female,15.1,96.7,3.04,Bachelor,97.0,1
+STU_1274,Male,10.1,92.5,3.81,Bachelor,86.7,1
+STU_1275,Female,17.3,66.2,3.27,Bachelor,85.4,1
+STU_1276,F,16.0,76.3,4.0,Doctorate,95.3,1
+STU_1277,F,12.0,82.0,3.4,Master,86.3,1
+STU_1278,Female,,84.1,,Some College,92.0,1
+STU_1279,female,13.1,92.4,3.05,Some College,87.4,1
+STU_1280,Female,,87.1,3.27,Some College,89.7,1
+STU_1281,Female,18.3,69.0,3.12,Master,92.5,1
+STU_1282,F,22.9,89.6,3.55,High School,100.0,1
+STU_1283,M,8.8,92.3,3.68,Bachelor,88.8,1
+STU_1284,F,,91.7,2.81,Master,100.0,1
+STU_1285,F,5.2,98.0,2.53,Bachelor,65.0,1
+STU_1286,Male,14.2,95.0,2.28,Master,86.2,1
+STU_1287,Female,,90.5,3.45,Bachelor,100.0,1
+STU_1288,F,,84.2,2.65,Master,92.2,1
+STU_1289,Female,11.9,65.1,2.12,High School,74.5,1
+STU_1290,Male,14.0,90.2,3.39,,86.5,1
+STU_1291,Female,12.5,87.5,,Bachelor,95.0,1
+STU_1292,F,12.1,88.3,3.2,Master,86.9,1
+STU_1293,Female,19.2,69.7,3.62,High School,100.0,1
+STU_1294,Male,16.8,72.0,3.24,High School,92.5,1
+STU_1295,M,11.5,97.6,3.15,Some College,86.5,1
+STU_1296,Female,19.5,84.5,3.66,Master,100.0,1
+STU_1297,F,16.5,93.2,3.05,Bachelor,94.8,1
+STU_1298,Male,19.1,85.3,3.33,Doctorate,100.0,1
+STU_1299,F,18.1,85.4,3.36,High School,100.0,1
+STU_1300,F,10.9,96.3,2.87,,93.1,1
+STU_1301,Female,12.2,78.8,3.7,Some College,87.7,1
+STU_1302,F,18.7,86.2,3.11,Master,97.7,1
+STU_1303,Female,18.1,79.5,2.82,Doctorate,88.1,1
+STU_1304,M,14.9,79.8,3.47,Doctorate,85.2,1
+STU_1305,F,15.6,81.3,2.75,Doctorate,82.5,1
+STU_1306,F,21.4,87.7,3.21,Master,100.0,1
+STU_1307,F,12.0,79.3,3.2,,85.8,1
+STU_1308,female,17.7,100.0,3.74,High School,100.0,1
+STU_1309,female,14.0,74.3,3.44,Master,91.6,1
+STU_1310,Male,13.9,82.8,3.19,Doctorate,87.3,1
+STU_1311,female,20.5,79.7,3.61,High School,100.0,1
+STU_1312,Male,19.1,100.0,3.9,High School,100.0,1
+STU_1313,female,,87.4,3.48,,100.0,1
+STU_1314,M,21.5,97.4,3.21,Doctorate,100.0,1
+STU_1315,Male,15.1,67.2,2.54,High School,76.9,1
+STU_1316,female,18.4,88.2,2.67,Some College,88.5,1
+STU_1317,M,13.4,95.7,3.05,High School,89.3,1
+STU_1318,female,16.6,86.0,2.9,,93.3,1
+STU_1319,Female,14.3,97.8,3.11,Bachelor,91.5,1
+STU_1320,Female,15.5,78.8,3.23,,90.9,1
+STU_1321,M,,100.0,3.46,Master,100.0,1
+STU_1322,F,10.9,100.0,3.16,High School,88.4,1
+STU_1323,F,25.5,80.6,3.44,,100.0,1
+STU_1324,Female,10.0,79.7,3.23,High School,80.4,1
+STU_1325,Female,8.9,100.0,2.21,Some College,79.0,1
+STU_1326,F,20.8,100.0,2.73,Doctorate,100.0,1
+STU_1327,Male,19.0,78.7,3.13,Some College,100.0,1
+STU_1328,F,18.1,80.0,2.6,Some College,92.2,1
+STU_1329,female,18.1,81.6,3.5,Some College,100.0,1
+STU_1330,Male,14.9,68.9,3.97,,94.9,1
+STU_1331,female,10.5,74.0,3.81,Some College,84.1,1
+STU_1332,Female,15.4,73.0,3.09,Doctorate,91.6,1
+STU_1333,Male,11.6,75.8,3.95,Doctorate,88.6,1
+STU_1334,female,19.9,84.6,3.27,Doctorate,100.0,1
+STU_1335,female,14.3,87.8,3.03,Master,92.3,1
+STU_1336,Male,10.9,100.0,2.89,Some College,82.5,1
+STU_1337,M,13.4,73.0,3.05,Doctorate,83.5,1
+STU_1338,F,,96.8,3.01,Master,100.0,1
+STU_1339,female,12.2,82.4,3.29,Some College,85.3,1
+STU_1340,F,10.9,84.4,3.28,Some College,83.5,1
+STU_1341,F,16.2,93.1,3.2,High School,91.0,1
+STU_1342,Female,16.2,71.5,3.42,Some College,89.4,1
+STU_1343,F,12.5,89.6,3.8,High School,94.1,1
+STU_1344,female,12.6,87.0,3.67,Bachelor,92.5,1
+STU_1345,Female,16.2,90.9,2.46,Bachelor,87.6,1
+STU_1346,Male,7.8,88.5,1.92,Master,73.0,1
+STU_1347,female,8.0,100.0,3.67,High School,83.5,1
+STU_1348,Female,11.4,77.3,2.52,Bachelor,80.0,1
+STU_1349,Female,13.9,78.6,3.09,Bachelor,88.4,1
+STU_1350,F,16.6,77.5,2.61,Bachelor,85.8,1
+STU_1351,Male,22.4,78.3,2.3,Some College,100.0,1
+STU_1352,female,19.3,77.4,3.47,High School,96.4,1
+STU_1353,female,14.2,99.3,3.58,Bachelor,100.0,1
+STU_1354,F,14.9,100.0,2.91,High School,100.0,1
+STU_1355,Male,10.0,78.2,1.9,Doctorate,65.8,1
+STU_1356,female,14.9,75.0,2.93,Doctorate,91.8,1
+STU_1357,Male,13.6,90.7,3.4,Some College,92.4,1
+STU_1358,female,16.6,78.4,2.46,Doctorate,88.7,1
+STU_1359,F,10.9,92.6,3.29,,88.4,1
+STU_1360,M,17.6,87.4,3.19,High School,98.7,1
+STU_1361,female,22.7,66.8,3.49,Bachelor,100.0,1
+STU_1362,Female,14.5,100.0,3.26,Master,100.0,1
+STU_1363,Female,,100.0,2.71,Master,92.1,1
+STU_1364,M,18.5,77.6,3.8,Doctorate,100.0,1
+STU_1365,female,13.0,80.3,3.12,High School,79.0,1
+STU_1366,Female,16.1,88.4,3.19,Bachelor,100.0,1
+STU_1367,Female,15.1,89.0,2.73,Master,95.2,1
+STU_1368,female,15.5,92.9,,Some College,90.7,1
+STU_1369,Male,11.1,100.0,2.76,Bachelor,84.9,1
+STU_1370,female,15.1,82.9,3.11,Doctorate,86.8,1
+STU_1371,Male,17.5,75.4,,,99.8,1
+STU_1372,M,22.3,68.4,2.51,Some College,95.3,1
+STU_1373,F,19.8,76.2,2.39,,96.3,1
+STU_1374,M,25.8,84.6,3.94,,100.0,1
+STU_1375,F,11.2,100.0,3.1,Master,95.0,1
+STU_1376,Female,19.4,78.8,2.87,Bachelor,94.9,1
+STU_1377,Female,15.9,87.7,3.72,High School,99.0,1
+STU_1378,Female,25.9,84.8,2.9,High School,100.0,1
+STU_1379,Male,11.0,99.3,4.0,Bachelor,92.7,1
+STU_1380,F,,100.0,3.54,,95.9,1
+STU_1381,Female,12.0,78.6,2.96,Some College,88.0,1
+STU_1382,female,4.4,79.1,4.0,,68.4,1
+STU_1383,F,12.4,97.5,2.9,Master,87.1,1
+STU_1384,F,11.2,93.2,3.57,Doctorate,90.4,1
+STU_1385,Male,15.8,100.0,3.35,High School,100.0,1
+STU_1386,M,16.7,92.0,3.85,Doctorate,100.0,1
+STU_1387,Male,24.4,80.7,3.98,,100.0,1
+STU_1388,Female,19.8,92.1,3.22,Doctorate,100.0,1
+STU_1389,female,12.1,98.3,,Master,88.4,1
+STU_1390,female,10.5,94.8,3.43,Some College,90.6,1
+STU_1391,Female,17.5,91.1,2.86,Some College,97.8,1
+STU_1392,female,8.4,97.8,,Doctorate,87.9,1
+STU_1393,Male,24.2,99.0,3.27,Doctorate,100.0,1
+STU_1394,Male,20.9,100.0,3.02,High School,100.0,1
+STU_1395,Female,12.7,92.8,3.29,Some College,89.9,1
+STU_1396,female,6.4,83.0,2.53,High School,66.5,1
+STU_1397,F,21.8,86.8,2.71,Doctorate,100.0,1
+STU_1398,M,14.4,99.5,,,100.0,1
+STU_1399,F,21.2,75.2,2.87,Some College,98.5,1
+STU_1400,Male,7.0,89.4,2.68,Master,75.4,1
+STU_1401,Male,12.0,80.3,3.47,High School,84.9,1
+STU_1402,Male,15.0,85.3,3.79,High School,100.0,1
+STU_1403,Male,15.2,100.0,3.56,Bachelor,100.0,1
+STU_1404,M,12.7,87.3,3.7,Some College,92.0,1
+STU_1405,Female,18.1,85.6,2.82,Some College,98.4,1
+STU_1406,Male,9.7,68.7,2.49,High School,62.5,1
+STU_1407,female,14.3,94.0,3.95,Master,96.2,1
+STU_1408,M,15.6,92.7,3.04,Some College,90.9,1
+STU_1409,Male,17.6,100.0,3.07,High School,100.0,1
+STU_1410,female,18.6,81.3,3.86,Bachelor,100.0,1
+STU_1411,Male,9.4,87.6,3.48,,92.5,1
+STU_1412,Female,7.3,88.0,3.43,Some College,81.3,1
+STU_1413,M,21.4,100.0,4.0,Doctorate,100.0,1
+STU_1414,Female,16.7,83.9,2.88,,86.1,1
+STU_1415,M,11.3,88.3,3.66,,87.3,1
+STU_1416,Male,22.8,92.3,3.23,Some College,100.0,1
+STU_1417,Male,15.6,87.2,3.33,Doctorate,93.4,1
+STU_1418,M,20.9,79.6,3.96,Doctorate,100.0,1
+STU_1419,female,15.3,87.3,3.45,High School,94.3,1
+STU_1420,female,,97.9,3.47,,100.0,1
+STU_1421,Male,23.8,72.7,3.74,Master,100.0,1
+STU_1422,Male,13.8,86.6,3.02,Doctorate,84.9,1
+STU_1423,Female,19.9,76.6,2.78,Master,97.6,1
+STU_1424,Male,18.2,99.3,2.68,Master,100.0,1
+STU_1425,M,21.8,66.7,2.22,High School,88.7,1
+STU_1426,female,10.2,78.3,4.0,Bachelor,75.6,1
+STU_1427,female,18.4,89.5,2.65,Master,96.3,1
+STU_1428,Female,20.3,100.0,3.09,Doctorate,100.0,1
+STU_1429,female,6.2,84.2,3.06,Doctorate,79.6,1
+STU_1430,female,9.1,78.3,3.35,Master,73.2,1
+STU_1431,F,,100.0,3.61,Doctorate,81.4,1
+STU_1432,M,13.7,67.6,3.63,Some College,84.4,1
+STU_1433,F,18.6,58.6,,High School,87.2,1
+STU_1434,female,22.5,90.3,3.12,Doctorate,100.0,1
+STU_1435,Female,15.4,79.0,,High School,86.2,1
+STU_1436,Female,23.1,72.7,3.08,Master,100.0,1
+STU_1437,female,8.1,93.5,4.0,Master,89.1,1
+STU_1438,Male,6.5,87.9,3.45,Master,81.4,1
+STU_1439,F,14.7,78.2,3.57,High School,92.6,1
+STU_1440,female,16.9,69.6,3.53,,94.5,1
+STU_1441,Female,14.8,95.5,3.79,Some College,99.5,1
+STU_1442,Female,,92.8,3.29,High School,74.9,1
+STU_1443,F,14.6,83.8,2.55,Some College,84.7,1
+STU_1444,M,8.5,100.0,3.4,Doctorate,88.4,1
+STU_1445,female,18.3,72.2,2.87,Doctorate,90.6,1
+STU_1446,female,16.8,66.7,2.94,High School,88.7,1
+STU_1447,M,10.3,76.7,3.49,Bachelor,81.1,1
+STU_1448,F,12.4,84.5,3.82,Some College,96.1,1
+STU_1449,F,9.7,87.9,3.21,Master,82.0,1
+STU_1450,Female,14.7,82.1,3.35,Some College,84.9,1
+STU_1451,M,19.8,89.2,4.0,Doctorate,100.0,1
+STU_1452,F,10.1,70.0,3.32,Doctorate,73.2,1
+STU_1453,Male,17.5,100.0,4.0,High School,100.0,1
+STU_1454,female,,84.0,,Bachelor,86.1,1
+STU_1455,Female,11.0,98.4,2.32,Master,87.6,1
+STU_1456,M,14.5,89.1,3.58,Some College,87.6,1
+STU_1457,Female,9.8,90.5,3.39,Bachelor,97.4,1
+STU_1458,F,12.2,91.8,3.84,Master,98.5,1
+STU_1459,F,,90.4,3.54,Doctorate,85.2,1
+STU_1460,Male,24.8,92.7,3.13,Doctorate,100.0,1
+STU_1461,female,15.2,100.0,2.59,High School,95.3,1
+STU_1462,M,11.5,87.4,3.1,High School,87.1,1
+STU_1463,Female,16.1,93.5,2.77,Some College,97.6,1
+STU_1464,female,14.4,83.9,2.91,Bachelor,90.7,1
+STU_1465,F,13.9,100.0,,Bachelor,98.9,1
+STU_1466,female,18.1,76.9,4.0,Master,100.0,1
+STU_1467,Female,18.8,100.0,3.4,,100.0,1
+STU_1468,female,12.3,84.5,2.6,High School,80.9,1
+STU_1469,F,12.1,67.8,3.42,Some College,85.6,1
+STU_1470,female,,86.5,3.8,,97.3,1
+STU_1471,M,3.5,76.8,2.9,,49.9,0
+STU_1472,female,,95.1,3.13,Bachelor,82.0,1
+STU_1473,M,,77.2,3.21,High School,100.0,1
+STU_1474,female,23.2,79.6,2.81,Doctorate,100.0,1
+STU_1475,F,13.8,62.3,3.52,High School,81.9,1
+STU_1476,Male,17.9,79.6,,Bachelor,100.0,1
+STU_1477,Male,16.6,55.9,3.41,Doctorate,90.0,1
+STU_1478,M,30.4,66.0,2.76,Master,100.0,1
+STU_1479,M,20.6,94.1,2.98,Some College,100.0,1
+STU_1480,Male,14.4,94.4,3.56,Master,94.0,1
+STU_1481,F,10.2,90.1,,Doctorate,77.0,1
+STU_1482,F,7.0,73.4,4.0,Doctorate,74.3,1
+STU_1483,female,16.0,84.4,3.0,Doctorate,96.4,1
+STU_1484,M,11.2,85.0,3.31,Bachelor,88.9,1
+STU_1485,F,7.9,71.1,3.67,Doctorate,77.2,1
+STU_1486,Female,11.8,100.0,2.49,Some College,88.8,1
+STU_1487,female,,95.5,2.32,,79.9,1
+STU_1488,female,23.4,82.3,2.44,Doctorate,100.0,1
+STU_1489,Male,19.4,85.3,3.83,Bachelor,100.0,1
+STU_1490,M,15.0,87.5,2.92,Some College,94.6,1
+STU_1491,F,22.4,60.5,4.0,Some College,100.0,1
+STU_1492,F,15.4,82.0,2.92,Bachelor,94.8,1
+STU_1493,female,10.7,76.8,3.29,High School,83.4,1
+STU_1494,M,22.6,73.0,3.97,Master,100.0,1
+STU_1495,M,17.7,81.6,4.0,Doctorate,100.0,1
+STU_1496,M,9.8,100.0,4.0,Master,93.5,1
+STU_1497,Male,14.0,92.7,3.8,Some College,94.8,1
+STU_1498,F,10.6,78.1,3.71,Master,83.6,1
+STU_1499,M,8.1,91.9,3.5,High School,79.6,1
+STU_1000,Female,17.5,96.1,3.9,,100.0,1
+STU_1001,Female,14.3,100.0,3.66,High School,98.5,1
+STU_1002,female,,68.2,3.23,Master,89.9,1
+STU_1003,Male,22.6,91.8,2.88,,100.0,1
+STU_1004,Male,13.8,77.2,,Some College,89.0,1
+STU_1005,Male,,79.2,3.4,Master,145.0,1
+STU_1006,Female,22.9,77.9,3.65,High School,100.0,1
+STU_1007,F,18.8,74.6,3.52,Bachelor,100.0,1
+STU_1008,Female,12.7,85.6,3.72,Master,92.3,1
+STU_1009,F,17.7,75.0,2.93,Bachelor,98.3,1

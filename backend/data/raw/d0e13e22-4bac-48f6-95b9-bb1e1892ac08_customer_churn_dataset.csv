@@ -1,0 +1,1001 @@
+customer_id,age,tenure_months,monthly_charges,total_charges,contract_type,payment_method,churn
+CUST_20000,49,63,123.55,7785.64,One Year,Bank Transfer,1
+CUST_20001,29,26,116.69,3029.0,Two Year,Credit Card,0
+CUST_20002,35,44,84.01,3693.64,month-to-month,Electronic Check,0
+CUST_20003,24,47,84.13,3964.05,Month-to-Month,Bank Transfer,0
+CUST_20004,41,69,24.35,1685.12,One Year,Mailed Check,0
+CUST_20005,29,56,43.93,2460.14,One Year,Electronic Check,0
+CUST_20006,65,70,45.36,3188.71,Two Year,Electronic Check,0
+CUST_20007,27,42,118.9,4993.78,month-to-month,Mailed Check,0
+CUST_20008,31,42,100.77,4227.5,One Year,Credit Card,1
+CUST_20009,58,15,47.65,718.34,Two Year,Bank Transfer,0
+CUST_20010,22,48,78.53,3766.77,month-to-month,Credit Card,0
+CUST_20011,58,4,74.0,276.21,Month-to-Month,Credit Card,1
+CUST_20012,71,65,35.94,2339.28,Two Year,Bank Transfer,0
+CUST_20013,46,24,81.32,1956.02,One Year,Bank Transfer,1
+CUST_20014,18,43,69.93,3016.36,One Year,Bank Transfer,0
+CUST_20015,64,11,70.14,764.57,Month-to-Month,Credit Card,0
+CUST_20016,23,66,24.14,1602.86,month-to-month,Mailed Check,0
+CUST_20017,30,9,56.19,508.31,Two Year,Bank Transfer,0
+CUST_20018,47,15,72.32,1080.72,One Year,Mailed Check,1
+CUST_20019,58,29,69.0,,month-to-month,Credit Card,0
+CUST_20020,67,18,81.22,1464.62,Two Year,Credit Card,0
+CUST_20021,37,63,52.52,3306.07,One Year,Electronic Check,0
+CUST_20022,65,28,61.79,1725.72,month-to-month,Credit Card,0
+CUST_20023,26,34,70.62,2416.9,month-to-month,Mailed Check,1
+CUST_20024,69,15,95.74,1451.55,One Year,Mailed Check,0
+CUST_20025,47,22,60.35,1318.43,Month-to-Month,Bank Transfer,1
+CUST_20026,69,26,35.31,910.64,month-to-month,Credit Card,0
+CUST_20027,52,65,42.8,2803.53,month-to-month,Electronic Check,0
+CUST_20028,62,7,38.68,270.63,Two Year,Bank Transfer,1
+CUST_20029,26,44,62.02,2721.14,One Year,Electronic Check,0
+CUST_20030,37,41,115.62,4735.77,Month-to-Month,Electronic Check,1
+CUST_20031,28,69,63.1,4358.25,Two Year,Credit Card,0
+CUST_20032,30,46,93.36,4284.96,Two Year,Mailed Check,0
+CUST_20033,49,25,58.72,1472.01,month-to-month,Electronic Check,1
+CUST_20034,61,51,47.42,2414.52,month-to-month,Bank Transfer,0
+CUST_20035,41,37,37.29,1386.28,One Year,Credit Card,0
+CUST_20036,18,63,18.0,1141.86,month-to-month,Electronic Check,0
+CUST_20037,59,53,19.88,1044.86,Month-to-Month,Electronic Check,0
+CUST_20038,73,10,46.82,467.76,month-to-month,Bank Transfer,1
+CUST_20039,27,31,70.86,2207.59,month-to-month,Mailed Check,1
+CUST_20040,65,71,109.18,7762.77,Month-to-Month,Electronic Check,0
+CUST_20041,26,59,73.76,4362.54,month-to-month,Mailed Check,0
+CUST_20042,54,58,58.48,3389.17,One Year,Credit Card,1
+CUST_20043,37,61,43.37,2635.88,Month-to-Month,Mailed Check,1
+CUST_20044,53,65,60.25,3894.96,Two Year,Electronic Check,0
+CUST_20045,46,32,32.39,1046.65,Month-to-Month,Mailed Check,0
+CUST_20046,25,23,42.54,969.84,Two Year,Credit Card,0
+CUST_20047,28,4,84.12,349.0,Two Year,Electronic Check,0
+CUST_20048,70,53,62.93,3343.31,Month-to-Month,Bank Transfer,0
+CUST_20049,74,10,58.15,571.83,Two Year,Electronic Check,0
+CUST_20050,57,61,52.38,3200.57,One Year,Bank Transfer,0
+CUST_20051,56,43,74.55,3203.37,Month-to-Month,Credit Card,0
+CUST_20052,64,2,56.12,106.01,month-to-month,Credit Card,0
+CUST_20053,27,16,70.39,1130.41,One Year,,0
+CUST_20054,70,39,79.66,3132.49,Two Year,Electronic Check,1
+CUST_20055,36,66,34.66,2308.81,Month-to-Month,Credit Card,0
+CUST_20056,73,11,44.8,505.5,One Year,Electronic Check,0
+CUST_20057,25,64,86.92,5561.28,month-to-month,Credit Card,1
+CUST_20058,57,12,72.2,870.48,Two Year,Bank Transfer,0
+CUST_20059,33,68,76.95,5245.39,month-to-month,Bank Transfer,1
+CUST_20060,62,17,86.81,1488.81,One Year,Mailed Check,0
+CUST_20061,18,31,83.36,2576.93,month-to-month,Mailed Check,1
+CUST_20062,70,63,35.05,2199.3,Two Year,Electronic Check,0
+CUST_20063,60,63,51.83,,One Year,Credit Card,0
+CUST_20064,30,43,105.32,4534.58,Month-to-Month,Electronic Check,0
+CUST_20065,35,11,73.99,,Month-to-Month,Electronic Check,1
+CUST_20066,74,49,61.33,3010.67,Month-to-Month,Credit Card,0
+CUST_20067,29,34,51.97,1767.89,Month-to-Month,Mailed Check,0
+CUST_20068,69,53,18.76,985.67,Two Year,Mailed Check,0
+CUST_20069,33,25,83.54,2091.38,month-to-month,Electronic Check,1
+CUST_20070,51,20,53.21,1067.26,Month-to-Month,Mailed Check,0
+CUST_20071,47,24,71.67,1707.19,month-to-month,Credit Card,0
+CUST_20072,42,59,57.93,3405.0,One Year,Credit Card,0
+CUST_20073,54,49,76.58,3754.5,One Year,Bank Transfer,0
+CUST_20074,37,64,52.24,3344.01,One Year,Electronic Check,0
+CUST_20075,68,59,82.45,4844.18,month-to-month,Mailed Check,0
+CUST_20076,53,29,77.64,2246.51,One Year,Credit Card,1
+CUST_20077,48,48,83.11,3990.22,Month-to-Month,Bank Transfer,0
+CUST_20078,28,41,90.31,3696.16,One Year,Electronic Check,0
+CUST_20079,69,64,81.28,5210.48,Two Year,Credit Card,0
+CUST_20080,57,47,44.95,2101.01,Two Year,Electronic Check,0
+CUST_20081,38,23,101.67,2336.63,month-to-month,Bank Transfer,0
+CUST_20082,45,7,61.06,427.57,Month-to-Month,Electronic Check,0
+CUST_20083,26,11,103.04,1142.78,Month-to-Month,Credit Card,1
+CUST_20084,40,62,81.48,5065.88,Two Year,Bank Transfer,0
+CUST_20085,44,16,116.87,1875.68,month-to-month,Bank Transfer,0
+CUST_20086,69,32,38.73,1244.99,Month-to-Month,Mailed Check,0
+CUST_20087,41,24,57.71,1387.53,One Year,Mailed Check,0
+CUST_20088,64,17,111.42,1886.36,Two Year,Credit Card,1
+CUST_20089,65,27,44.26,1211.11,Two Year,Bank Transfer,0
+CUST_20090,72,16,47.05,756.49,Month-to-Month,Bank Transfer,0
+CUST_20091,55,43,60.86,2628.57,Two Year,Credit Card,0
+CUST_20092,40,66,71.81,4728.48,One Year,Bank Transfer,0
+CUST_20093,27,22,61.54,1354.04,Two Year,Electronic Check,0
+CUST_20094,63,35,84.69,2950.78,month-to-month,Electronic Check,0
+CUST_20095,20,27,110.82,2986.56,One Year,Bank Transfer,0
+CUST_20096,36,30,63.92,1919.45,month-to-month,Electronic Check,1
+CUST_20097,65,64,33.85,2166.36,Month-to-Month,Credit Card,0
+CUST_20098,46,31,66.29,2061.0,Two Year,Bank Transfer,1
+CUST_20099,29,43,48.31,2062.1,One Year,Mailed Check,0
+CUST_20100,28,14,145.74,2049.77,Month-to-Month,Mailed Check,1
+CUST_20101,67,28,67.23,1868.52,Two Year,Bank Transfer,0
+CUST_20102,48,1,92.65,86.92,One Year,Credit Card,1
+CUST_20103,53,69,66.21,,Month-to-Month,Electronic Check,0
+CUST_20104,46,53,99.77,5279.26,Month-to-Month,Bank Transfer,1
+CUST_20105,21,24,51.74,1239.55,month-to-month,Electronic Check,0
+CUST_20106,37,15,18.0,288.29,month-to-month,Credit Card,0
+CUST_20107,38,26,104.87,2716.32,Month-to-Month,Credit Card,1
+CUST_20108,65,19,105.61,2009.08,Two Year,Credit Card,0
+CUST_20109,32,17,23.16,383.98,One Year,Mailed Check,1
+CUST_20110,23,63,93.83,5911.2,Two Year,Bank Transfer,0
+CUST_20111,23,26,31.81,,month-to-month,Electronic Check,1
+CUST_20112,74,39,59.01,2287.75,One Year,Electronic Check,0
+CUST_20113,69,66,57.32,,Two Year,Credit Card,0
+CUST_20114,24,48,59.16,2850.63,Two Year,Electronic Check,0
+CUST_20115,42,51,89.98,4586.09,Month-to-Month,,0
+CUST_20116,57,64,56.6,3609.79,One Year,Electronic Check,0
+CUST_20117,55,15,82.42,1235.35,Two Year,Electronic Check,0
+CUST_20118,64,64,69.38,4431.79,Two Year,Mailed Check,1
+CUST_20119,25,15,106.56,1601.18,Two Year,Credit Card,0
+CUST_20120,55,54,54.93,2969.72,month-to-month,Electronic Check,0
+CUST_20121,22,69,58.0,4001.74,month-to-month,Credit Card,0
+CUST_20122,70,8,74.83,575.67,Month-to-Month,Electronic Check,0
+CUST_20123,41,67,18.0,1211.82,One Year,Bank Transfer,0
+CUST_20124,53,62,110.6,6860.09,Month-to-Month,Credit Card,1
+CUST_20125,33,3,94.17,295.3,One Year,Mailed Check,1
+CUST_20126,52,16,26.79,417.55,One Year,Mailed Check,0
+CUST_20127,21,48,76.95,3691.35,Month-to-Month,Bank Transfer,1
+CUST_20128,36,18,53.98,969.4,One Year,Credit Card,0
+CUST_20129,31,9,93.15,831.2,Two Year,Mailed Check,0
+CUST_20130,64,53,85.51,4510.41,Month-to-Month,Credit Card,1
+CUST_20131,21,16,106.29,1695.94,Two Year,Bank Transfer,0
+CUST_20132,64,18,51.72,923.88,Month-to-Month,Electronic Check,0
+CUST_20133,55,35,49.6,1722.8,month-to-month,Bank Transfer,0
+CUST_20134,72,25,52.83,1326.9,One Year,Mailed Check,0
+CUST_20135,47,24,74.45,1786.9,Two Year,Mailed Check,0
+CUST_20136,40,47,62.05,2911.27,One Year,Credit Card,0
+CUST_20137,39,56,24.85,1384.27,One Year,Electronic Check,0
+CUST_20138,39,26,60.37,1571.07,month-to-month,Electronic Check,0
+CUST_20139,35,65,46.1,2977.62,Two Year,Bank Transfer,1
+CUST_20140,41,57,64.09,3665.01,Two Year,Mailed Check,0
+CUST_20141,61,19,52.03,991.41,Two Year,Bank Transfer,0
+CUST_20142,48,33,84.26,2784.75,Two Year,Electronic Check,0
+CUST_20143,54,32,22.3,715.04,One Year,Mailed Check,0
+CUST_20144,25,13,78.95,1033.73,month-to-month,Bank Transfer,0
+CUST_20145,38,17,103.69,1755.47,One Year,Bank Transfer,0
+CUST_20146,45,51,58.65,3001.63,month-to-month,Electronic Check,0
+CUST_20147,29,37,96.26,3552.66,Two Year,Mailed Check,0
+CUST_20148,23,61,84.83,5175.73,Month-to-Month,Electronic Check,0
+CUST_20149,67,8,46.47,373.58,One Year,Credit Card,0
+CUST_20150,40,35,104.25,3647.77,Month-to-Month,Credit Card,0
+CUST_20151,43,5,127.8,660.93,Two Year,Credit Card,0
+CUST_20152,36,38,24.36,921.93,month-to-month,Bank Transfer,0
+CUST_20153,31,43,42.13,1809.79,month-to-month,Electronic Check,0
+CUST_20154,56,12,69.92,839.22,Month-to-Month,Credit Card,0
+CUST_20155,21,32,111.37,3568.75,Two Year,Mailed Check,0
+CUST_20156,74,67,47.23,3154.99,One Year,Mailed Check,0
+CUST_20157,32,14,64.57,904.83,Month-to-Month,Electronic Check,0
+CUST_20158,67,57,90.43,5164.1,month-to-month,Bank Transfer,0
+CUST_20159,41,67,63.95,4297.11,Month-to-Month,Credit Card,1
+CUST_20160,70,17,106.16,1800.83,Month-to-Month,Bank Transfer,1
+CUST_20161,31,64,73.99,4734.92,month-to-month,Mailed Check,0
+CUST_20162,65,44,56.87,2494.07,month-to-month,Bank Transfer,0
+CUST_20163,67,47,18.0,850.02,Two Year,Mailed Check,0
+CUST_20164,42,51,84.54,4306.24,One Year,Bank Transfer,0
+CUST_20165,38,38,48.06,,month-to-month,Credit Card,0
+CUST_20166,18,51,61.62,3137.77,Month-to-Month,,0
+CUST_20167,70,54,65.05,3504.7,Month-to-Month,Credit Card,0
+CUST_20168,65,7,38.7,266.26,Two Year,Credit Card,0
+CUST_20169,68,2,77.88,163.54,Month-to-Month,Bank Transfer,0
+CUST_20170,47,17,48.64,822.47,Month-to-Month,Electronic Check,0
+CUST_20171,71,36,101.02,3628.79,month-to-month,Credit Card,0
+CUST_20172,29,22,122.62,2703.41,Two Year,Mailed Check,1
+CUST_20173,58,34,58.39,,Month-to-Month,,0
+CUST_20174,45,68,85.65,5823.9,One Year,Electronic Check,0
+CUST_20175,63,45,63.55,2849.21,month-to-month,Credit Card,0
+CUST_20176,51,63,52.74,3339.35,month-to-month,Bank Transfer,1
+CUST_20177,42,37,62.71,,Month-to-Month,Electronic Check,0
+CUST_20178,54,44,87.19,3834.95,Two Year,Credit Card,0
+CUST_20179,56,12,81.87,1007.91,Month-to-Month,Bank Transfer,0
+CUST_20180,27,13,40.66,517.5,One Year,Mailed Check,0
+CUST_20181,70,7,56.15,395.97,Two Year,Bank Transfer,0
+CUST_20182,21,65,91.69,5967.64,One Year,Credit Card,0
+CUST_20183,61,16,92.03,,Month-to-Month,Bank Transfer,0
+CUST_20184,19,19,47.94,919.21,One Year,Mailed Check,0
+CUST_20185,33,7,84.05,574.2,One Year,Mailed Check,0
+CUST_20186,22,30,82.95,2487.64,One Year,Electronic Check,0
+CUST_20187,22,12,36.42,435.75,One Year,Electronic Check,0
+CUST_20188,54,49,37.29,1845.33,One Year,Credit Card,0
+CUST_20189,36,25,91.0,2282.92,month-to-month,Bank Transfer,0
+CUST_20190,69,51,74.2,3788.21,One Year,Bank Transfer,0
+CUST_20191,32,54,54.05,2932.29,Month-to-Month,Electronic Check,1
+CUST_20192,46,38,108.75,4120.92,One Year,Credit Card,1
+CUST_20193,35,48,50.96,2454.3,One Year,Bank Transfer,0
+CUST_20194,41,70,52.82,3694.67,Month-to-Month,Credit Card,0
+CUST_20195,64,58,82.89,4805.06,Month-to-Month,Mailed Check,0
+CUST_20196,70,43,91.01,3939.14,Two Year,Electronic Check,1
+CUST_20197,34,65,34.97,2267.14,One Year,Mailed Check,0
+CUST_20198,24,23,51.85,1191.82,month-to-month,Bank Transfer,0
+CUST_20199,25,49,127.03,6232.55,One Year,Mailed Check,0
+CUST_20200,38,19,18.0,354.73,Month-to-Month,Electronic Check,0
+CUST_20201,28,43,53.5,,Month-to-Month,,1
+CUST_20202,60,56,71.03,3961.22,Month-to-Month,,0
+CUST_20203,50,66,77.07,5082.44,month-to-month,,0
+CUST_20204,73,39,79.89,3127.93,Month-to-Month,Mailed Check,1
+CUST_20205,61,30,35.74,1081.35,Two Year,Credit Card,0
+CUST_20206,68,39,89.62,3489.93,month-to-month,Bank Transfer,0
+CUST_20207,57,35,42.01,1459.59,One Year,Bank Transfer,0
+CUST_20208,63,26,89.99,2341.05,Month-to-Month,Mailed Check,1
+CUST_20209,41,21,60.98,1275.1,Month-to-Month,Bank Transfer,0
+CUST_20210,40,13,58.08,753.2,Two Year,Electronic Check,0
+CUST_20211,39,16,63.85,1021.54,Month-to-Month,Bank Transfer,1
+CUST_20212,44,63,52.67,3304.14,Month-to-Month,Mailed Check,1
+CUST_20213,30,22,54.25,1181.23,Two Year,Bank Transfer,0
+CUST_20214,20,38,79.84,3046.4,Two Year,Electronic Check,0
+CUST_20215,58,39,18.0,693.03,One Year,Mailed Check,0
+CUST_20216,72,18,68.17,1212.88,One Year,Bank Transfer,0
+CUST_20217,35,29,52.93,1528.03,month-to-month,Bank Transfer,0
+CUST_20218,19,70,48.25,3367.43,month-to-month,Bank Transfer,0
+CUST_20219,43,13,58.17,754.67,One Year,Bank Transfer,0
+CUST_20220,20,65,51.51,3364.65,Two Year,Electronic Check,0
+CUST_20221,34,38,34.24,1291.25,Month-to-Month,Credit Card,0
+CUST_20222,68,66,18.0,1177.1,One Year,Electronic Check,0
+CUST_20223,20,44,64.26,2839.35,Two Year,Electronic Check,1
+CUST_20224,42,69,58.76,4057.6,month-to-month,,0
+CUST_20225,33,6,62.78,371.78,One Year,Mailed Check,0
+CUST_20226,47,8,71.27,574.02,month-to-month,Electronic Check,1
+CUST_20227,24,55,97.7,5366.89,One Year,Credit Card,0
+CUST_20228,46,25,88.56,2225.8,One Year,Bank Transfer,0
+CUST_20229,60,47,46.94,2216.35,month-to-month,Mailed Check,0
+CUST_20230,40,38,41.14,1577.91,One Year,Electronic Check,0
+CUST_20231,70,16,47.49,744.82,One Year,Electronic Check,0
+CUST_20232,66,54,47.31,2535.48,month-to-month,Credit Card,0
+CUST_20233,38,18,52.07,,month-to-month,Mailed Check,0
+CUST_20234,43,16,87.6,1406.95,month-to-month,Credit Card,0
+CUST_20235,51,16,74.46,1192.55,One Year,Electronic Check,0
+CUST_20236,64,43,28.32,1226.31,Two Year,Mailed Check,1
+CUST_20237,72,7,84.75,597.35,Month-to-Month,Credit Card,0
+CUST_20238,25,13,83.06,1087.81,One Year,Mailed Check,1
+CUST_20239,26,29,78.92,2293.17,Two Year,Electronic Check,0
+CUST_20240,34,24,80.54,1927.81,Month-to-Month,Bank Transfer,0
+CUST_20241,47,9,50.44,444.7,One Year,Bank Transfer,0
+CUST_20242,18,11,117.65,1302.09,Two Year,Electronic Check,1
+CUST_20243,62,42,48.09,2019.38,Two Year,Credit Card,0
+CUST_20244,58,56,81.34,4550.35,Month-to-Month,Electronic Check,0
+CUST_20245,57,67,71.98,4826.55,month-to-month,Bank Transfer,1
+CUST_20246,34,66,90.11,5964.55,One Year,Credit Card,0
+CUST_20247,56,11,82.14,891.74,Two Year,Electronic Check,0
+CUST_20248,63,28,60.66,1674.69,Two Year,Credit Card,0
+CUST_20249,57,57,86.68,4949.84,month-to-month,Mailed Check,1
+CUST_20250,57,71,79.7,5655.74,Two Year,Credit Card,0
+CUST_20251,70,71,70.6,5000.07,Month-to-Month,Credit Card,0
+CUST_20252,53,12,38.65,463.69,month-to-month,Mailed Check,0
+CUST_20253,43,14,31.57,439.68,Two Year,Bank Transfer,0
+CUST_20254,49,37,26.79,1004.95,Month-to-Month,Credit Card,0
+CUST_20255,29,13,64.08,827.23,One Year,Bank Transfer,0
+CUST_20256,26,48,59.7,,Month-to-Month,Bank Transfer,0
+CUST_20257,29,61,59.88,3648.86,Two Year,Electronic Check,0
+CUST_20258,30,38,28.61,1087.99,month-to-month,Credit Card,1
+CUST_20259,33,7,34.46,246.92,Month-to-Month,Bank Transfer,0
+CUST_20260,67,4,18.0,67.82,month-to-month,Mailed Check,0
+CUST_20261,68,40,60.5,2429.35,Month-to-Month,,1
+CUST_20262,65,53,103.17,5466.97,Two Year,Credit Card,1
+CUST_20263,40,10,60.19,610.17,Month-to-Month,Mailed Check,0
+CUST_20264,55,64,53.42,3425.8,One Year,Electronic Check,0
+CUST_20265,20,49,52.31,2555.83,Month-to-Month,Credit Card,0
+CUST_20266,56,59,80.27,4736.96,month-to-month,Mailed Check,0
+CUST_20267,60,25,62.66,1567.31,One Year,Bank Transfer,0
+CUST_20268,19,11,59.63,,month-to-month,Bank Transfer,0
+CUST_20269,52,1,118.85,128.37,month-to-month,Electronic Check,1
+CUST_20270,55,12,76.94,923.57,Month-to-Month,Bank Transfer,1
+CUST_20271,53,37,75.38,2801.09,One Year,Electronic Check,0
+CUST_20272,60,47,29.41,1372.78,month-to-month,Credit Card,0
+CUST_20273,69,1,77.55,89.1,month-to-month,Mailed Check,0
+CUST_20274,55,55,101.31,5566.82,Two Year,Electronic Check,1
+CUST_20275,62,62,68.81,4265.18,Two Year,Mailed Check,0
+CUST_20276,68,1,20.76,40.27,One Year,Mailed Check,1
+CUST_20277,62,16,44.04,681.39,Two Year,Bank Transfer,0
+CUST_20278,67,47,65.83,,month-to-month,Credit Card,0
+CUST_20279,49,39,69.94,2734.17,One Year,Electronic Check,0
+CUST_20280,33,16,48.89,776.34,One Year,Mailed Check,0
+CUST_20281,39,22,48.24,1063.73,month-to-month,Credit Card,0
+CUST_20282,21,51,62.66,3196.94,Two Year,Mailed Check,0
+CUST_20283,73,47,71.27,3349.06,One Year,Credit Card,0
+CUST_20284,27,31,62.17,1919.85,month-to-month,Credit Card,0
+CUST_20285,47,70,56.87,3964.8,Month-to-Month,Mailed Check,0
+CUST_20286,48,66,59.91,3955.71,Month-to-Month,Credit Card,0
+CUST_20287,53,48,77.21,3716.92,Month-to-Month,Mailed Check,1
+CUST_20288,58,9,90.72,812.95,Month-to-Month,Bank Transfer,0
+CUST_20289,72,66,65.27,4309.72,month-to-month,Credit Card,0
+CUST_20290,42,64,77.71,4977.3,Two Year,Credit Card,0
+CUST_20291,48,43,54.44,2323.22,month-to-month,Bank Transfer,0
+CUST_20292,57,32,18.0,576.07,Two Year,Electronic Check,0
+CUST_20293,40,42,49.14,2064.81,Two Year,,0
+CUST_20294,71,61,46.8,2842.8,One Year,Credit Card,0
+CUST_20295,35,15,60.59,901.04,Two Year,Credit Card,0
+CUST_20296,71,48,58.02,,month-to-month,Credit Card,0
+CUST_20297,73,25,49.27,,One Year,Electronic Check,0
+CUST_20298,22,62,61.18,3806.53,One Year,Bank Transfer,0
+CUST_20299,35,34,79.12,2682.25,month-to-month,Credit Card,0
+CUST_20300,36,26,109.49,2858.12,Month-to-Month,Credit Card,0
+CUST_20301,37,24,53.81,1298.22,month-to-month,Mailed Check,0
+CUST_20302,36,49,117.44,5745.93,Month-to-Month,Mailed Check,0
+CUST_20303,25,25,65.91,1654.34,month-to-month,Mailed Check,0
+CUST_20304,21,66,44.7,2958.45,Month-to-Month,Mailed Check,0
+CUST_20305,52,36,53.71,1935.82,Month-to-Month,Electronic Check,0
+CUST_20306,30,58,74.64,4314.37,month-to-month,Electronic Check,0
+CUST_20307,48,17,59.95,995.55,Two Year,Electronic Check,0
+CUST_20308,73,4,70.09,293.29,Two Year,Electronic Check,0
+CUST_20309,38,58,84.24,4874.04,month-to-month,Bank Transfer,0
+CUST_20310,23,22,46.44,1007.93,One Year,Credit Card,0
+CUST_20311,71,62,76.82,,Month-to-Month,Credit Card,0
+CUST_20312,27,62,75.96,4709.4,One Year,Mailed Check,0
+CUST_20313,52,41,48.52,2000.18,month-to-month,Electronic Check,0
+CUST_20314,72,55,78.66,4318.38,month-to-month,Bank Transfer,0
+CUST_20315,23,19,58.09,1111.71,One Year,Mailed Check,0
+CUST_20316,71,49,63.56,3113.8,Month-to-Month,Credit Card,0
+CUST_20317,74,64,71.71,4596.67,Two Year,Bank Transfer,0
+CUST_20318,43,39,53.61,2104.62,Month-to-Month,,0
+CUST_20319,32,68,109.38,7422.01,Month-to-Month,,0
+CUST_20320,46,17,73.93,1249.12,One Year,Electronic Check,1
+CUST_20321,28,18,71.63,,Two Year,Credit Card,0
+CUST_20322,29,39,64.45,2529.67,One Year,Bank Transfer,0
+CUST_20323,51,50,65.1,3261.81,One Year,,0
+CUST_20324,27,61,50.49,3080.18,Two Year,Credit Card,1
+CUST_20325,61,22,80.25,1753.33,One Year,Bank Transfer,0
+CUST_20326,38,16,41.21,635.41,Month-to-Month,Mailed Check,0
+CUST_20327,36,9,70.36,640.86,One Year,Credit Card,0
+CUST_20328,48,57,73.53,4188.69,One Year,Mailed Check,0
+CUST_20329,21,70,59.23,4141.16,Month-to-Month,Credit Card,1
+CUST_20330,64,27,85.32,,One Year,Credit Card,0
+CUST_20331,47,64,110.83,7110.28,month-to-month,Bank Transfer,0
+CUST_20332,65,12,86.28,1041.01,Month-to-Month,Electronic Check,1
+CUST_20333,66,19,71.09,1349.12,One Year,Electronic Check,0
+CUST_20334,45,2,66.49,145.1,month-to-month,Mailed Check,0
+CUST_20335,35,24,72.61,1746.64,month-to-month,Credit Card,0
+CUST_20336,25,53,63.88,3382.14,Two Year,Mailed Check,0
+CUST_20337,43,17,55.43,960.99,One Year,,0
+CUST_20338,64,32,61.81,1969.67,One Year,Electronic Check,1
+CUST_20339,48,8,95.32,757.83,One Year,Bank Transfer,1
+CUST_20340,56,65,93.07,6045.19,One Year,Mailed Check,0
+CUST_20341,39,42,28.35,1180.39,month-to-month,Bank Transfer,0
+CUST_20342,47,24,43.11,1029.78,month-to-month,Bank Transfer,1
+CUST_20343,24,65,49.77,3235.68,month-to-month,Electronic Check,0
+CUST_20344,72,34,95.72,3246.24,Month-to-Month,Mailed Check,0
+CUST_20345,65,38,23.68,877.69,One Year,Bank Transfer,0
+CUST_20346,65,16,61.53,996.25,Two Year,Electronic Check,0
+CUST_20347,24,42,109.56,4605.15,Month-to-Month,Credit Card,0
+CUST_20348,29,54,73.46,3988.0,Two Year,Electronic Check,0
+CUST_20349,51,4,44.95,166.33,One Year,Mailed Check,0
+CUST_20350,71,24,19.41,454.14,Month-to-Month,Electronic Check,0
+CUST_20351,62,36,112.9,,Month-to-Month,Bank Transfer,0
+CUST_20352,52,54,71.18,3844.62,Two Year,Bank Transfer,0
+CUST_20353,57,32,63.02,2005.95,Month-to-Month,Credit Card,0
+CUST_20354,50,9,93.85,847.12,One Year,Mailed Check,0
+CUST_20355,41,50,78.77,3940.52,Two Year,Bank Transfer,0
+CUST_20356,32,63,42.83,2697.19,One Year,Credit Card,0
+CUST_20357,66,5,90.06,455.71,One Year,Bank Transfer,1
+CUST_20358,39,36,110.27,3983.34,month-to-month,Mailed Check,0
+CUST_20359,44,13,93.54,1227.39,One Year,Mailed Check,1
+CUST_20360,32,48,38.54,1848.51,One Year,Credit Card,0
+CUST_20361,66,11,41.68,454.44,Two Year,,0
+CUST_20362,38,37,73.71,2744.9,One Year,,1
+CUST_20363,19,63,104.64,6590.09,Two Year,Electronic Check,0
+CUST_20364,24,34,59.95,2023.5,Two Year,Mailed Check,0
+CUST_20365,43,55,46.34,2534.37,month-to-month,Bank Transfer,0
+CUST_20366,63,25,42.21,1055.97,Two Year,Electronic Check,0
+CUST_20367,50,69,44.16,3051.29,One Year,Bank Transfer,0
+CUST_20368,50,16,57.97,923.16,Two Year,Credit Card,0
+CUST_20369,49,25,74.58,1860.11,Two Year,Mailed Check,0
+CUST_20370,59,26,102.56,2668.2,Two Year,Credit Card,0
+CUST_20371,60,11,97.31,1085.02,month-to-month,Credit Card,0
+CUST_20372,33,15,102.07,1533.29,One Year,,1
+CUST_20373,41,31,73.0,,One Year,Mailed Check,1
+CUST_20374,40,53,47.96,2539.73,Month-to-Month,Credit Card,0
+CUST_20375,64,30,36.85,1124.69,month-to-month,Electronic Check,0
+CUST_20376,48,3,59.51,164.12,Month-to-Month,Credit Card,0
+CUST_20377,64,34,20.26,685.83,month-to-month,Bank Transfer,0
+CUST_20378,57,54,67.43,3658.12,One Year,Mailed Check,0
+CUST_20379,25,62,54.25,3375.45,Two Year,Mailed Check,1
+CUST_20380,42,58,64.54,3747.23,One Year,Bank Transfer,0
+CUST_20381,59,4,47.29,189.16,month-to-month,Mailed Check,0
+CUST_20382,54,20,77.2,1558.08,month-to-month,Electronic Check,1
+CUST_20383,49,62,36.98,2294.38,One Year,Mailed Check,0
+CUST_20384,34,2,67.33,133.54,One Year,Electronic Check,1
+CUST_20385,41,58,57.48,3343.24,Month-to-Month,Credit Card,0
+CUST_20386,40,70,60.78,,Month-to-Month,Mailed Check,0
+CUST_20387,50,52,82.32,4267.11,month-to-month,Mailed Check,0
+CUST_20388,21,70,103.3,7237.86,month-to-month,Credit Card,1
+CUST_20389,30,16,83.69,1349.36,Month-to-Month,Credit Card,0
+CUST_20390,25,38,76.08,2891.2,Two Year,Bank Transfer,0
+CUST_20391,27,54,24.85,1355.87,One Year,Electronic Check,0
+CUST_20392,41,38,61.87,2345.58,One Year,Credit Card,1
+CUST_20393,68,69,66.2,4571.75,month-to-month,Electronic Check,0
+CUST_20394,49,14,53.66,,Month-to-Month,Credit Card,1
+CUST_20395,57,63,99.38,6267.99,Two Year,Bank Transfer,0
+CUST_20396,57,18,69.5,1261.0,Month-to-Month,Electronic Check,0
+CUST_20397,18,44,55.34,2403.52,One Year,Credit Card,0
+CUST_20398,42,65,128.91,8380.03,One Year,Credit Card,0
+CUST_20399,30,48,70.12,3369.47,Two Year,Bank Transfer,0
+CUST_20400,47,27,38.89,1065.99,Month-to-Month,Credit Card,0
+CUST_20401,37,30,75.03,2249.04,One Year,Mailed Check,0
+CUST_20402,49,51,59.33,3023.77,Month-to-Month,Credit Card,1
+CUST_20403,65,24,45.88,1099.41,month-to-month,Mailed Check,0
+CUST_20404,22,32,66.69,2129.51,Two Year,Electronic Check,0
+CUST_20405,23,31,132.63,4116.66,One Year,Mailed Check,0
+CUST_20406,63,14,77.05,1073.24,month-to-month,Electronic Check,0
+CUST_20407,70,51,50.7,2606.5,One Year,Electronic Check,0
+CUST_20408,25,16,117.03,1867.03,One Year,Mailed Check,0
+CUST_20409,58,30,55.54,1673.72,Two Year,,0
+CUST_20410,67,64,58.64,3761.47,One Year,Credit Card,0
+CUST_20411,27,67,20.38,1375.45,Month-to-Month,Credit Card,0
+CUST_20412,40,62,113.48,7042.1,month-to-month,Electronic Check,0
+CUST_20413,32,2,45.66,78.78,month-to-month,Mailed Check,0
+CUST_20414,67,14,18.0,252.83,One Year,Bank Transfer,0
+CUST_20415,51,11,88.52,988.83,Two Year,Credit Card,0
+CUST_20416,56,52,18.0,930.99,month-to-month,Mailed Check,0
+CUST_20417,43,18,100.35,1800.57,Two Year,Electronic Check,1
+CUST_20418,58,12,60.18,711.39,Month-to-Month,Mailed Check,0
+CUST_20419,35,62,60.87,3764.34,month-to-month,Mailed Check,0
+CUST_20420,62,36,54.76,1985.99,month-to-month,Credit Card,0
+CUST_20421,50,36,18.0,638.04,Two Year,Credit Card,0
+CUST_20422,37,49,82.78,4022.73,Month-to-Month,Credit Card,0
+CUST_20423,51,59,82.4,,Two Year,Bank Transfer,0
+CUST_20424,57,1,55.19,48.33,month-to-month,Mailed Check,0
+CUST_20425,58,59,57.85,3413.18,Month-to-Month,,1
+CUST_20426,45,25,46.51,1164.53,Month-to-Month,Bank Transfer,0
+CUST_20427,65,24,65.3,1574.59,Two Year,Mailed Check,0
+CUST_20428,31,55,95.27,5242.65,Two Year,Credit Card,1
+CUST_20429,24,28,77.7,2178.53,Two Year,Credit Card,0
+CUST_20430,33,28,66.26,1850.34,Month-to-Month,Credit Card,0
+CUST_20431,46,22,100.2,2199.47,Month-to-Month,Bank Transfer,0
+CUST_20432,36,63,101.01,6360.68,Month-to-Month,Credit Card,0
+CUST_20433,48,43,18.0,787.62,month-to-month,Electronic Check,0
+CUST_20434,66,4,88.34,353.64,month-to-month,Electronic Check,1
+CUST_20435,19,11,95.19,1049.97,Two Year,Mailed Check,1
+CUST_20436,58,29,18.0,513.38,One Year,Mailed Check,0
+CUST_20437,62,22,33.11,726.45,Two Year,Mailed Check,0
+CUST_20438,36,17,73.79,1234.2,One Year,Credit Card,0
+CUST_20439,52,56,64.16,3598.09,One Year,Mailed Check,0
+CUST_20440,74,21,47.72,1018.69,One Year,Credit Card,0
+CUST_20441,23,45,51.09,2286.55,One Year,Bank Transfer,0
+CUST_20442,64,31,88.36,2758.98,Two Year,Electronic Check,0
+CUST_20443,37,31,96.78,3010.66,Two Year,Electronic Check,0
+CUST_20444,45,37,83.62,,Month-to-Month,,0
+CUST_20445,44,18,33.76,615.7,One Year,Electronic Check,0
+CUST_20446,38,29,71.87,2087.84,Two Year,Credit Card,0
+CUST_20447,41,59,63.8,3763.96,Month-to-Month,Credit Card,0
+CUST_20448,69,35,61.2,2135.72,One Year,Bank Transfer,0
+CUST_20449,69,41,38.38,1579.12,month-to-month,Mailed Check,1
+CUST_20450,38,63,72.71,4596.27,Two Year,Electronic Check,0
+CUST_20451,35,30,64.44,1924.0,Two Year,Mailed Check,0
+CUST_20452,74,12,98.8,1181.75,Two Year,Electronic Check,0
+CUST_20453,18,38,107.56,4085.09,Two Year,Credit Card,0
+CUST_20454,62,65,88.88,5775.85,One Year,Credit Card,1
+CUST_20455,22,13,75.66,989.57,month-to-month,,0
+CUST_20456,69,68,78.53,5318.48,One Year,,1
+CUST_20457,67,24,87.71,2115.2,month-to-month,Credit Card,0
+CUST_20458,28,70,63.44,4451.93,Month-to-Month,,0
+CUST_20459,36,18,87.56,1586.24,Month-to-Month,Electronic Check,1
+CUST_20460,55,41,54.97,2249.2,Two Year,,1
+CUST_20461,74,46,84.58,3877.9,Two Year,Mailed Check,0
+CUST_20462,71,5,30.79,153.17,One Year,Credit Card,0
+CUST_20463,47,26,78.58,2049.89,One Year,Bank Transfer,0
+CUST_20464,27,17,61.68,1055.92,Two Year,Credit Card,0
+CUST_20465,23,20,48.95,957.0,One Year,Bank Transfer,1
+CUST_20466,55,17,72.16,1225.52,Month-to-Month,Bank Transfer,0
+CUST_20467,65,35,53.43,1885.22,Two Year,Credit Card,0
+CUST_20468,74,44,40.96,1809.87,Month-to-Month,Electronic Check,0
+CUST_20469,53,32,91.94,2941.64,Two Year,Mailed Check,0
+CUST_20470,33,21,53.76,1120.28,Two Year,Credit Card,1
+CUST_20471,58,46,43.44,1995.61,One Year,,0
+CUST_20472,60,21,89.31,1867.43,Two Year,Credit Card,0
+CUST_20473,25,17,89.52,1522.61,Month-to-Month,Bank Transfer,0
+CUST_20474,55,51,114.89,5858.33,One Year,Credit Card,0
+CUST_20475,64,55,64.93,3582.47,One Year,Credit Card,0
+CUST_20476,25,59,21.05,1239.54,Month-to-Month,Credit Card,0
+CUST_20477,45,24,52.19,1249.99,Month-to-Month,Mailed Check,0
+CUST_20478,51,47,74.05,3485.87,Two Year,Bank Transfer,0
+CUST_20479,54,57,28.25,1605.88,month-to-month,Mailed Check,0
+CUST_20480,61,54,113.47,6142.31,Month-to-Month,Electronic Check,1
+CUST_20481,45,28,66.07,1864.81,month-to-month,Bank Transfer,0
+CUST_20482,20,51,65.12,3330.32,Two Year,,0
+CUST_20483,21,57,47.13,2684.49,Month-to-Month,Bank Transfer,1
+CUST_20484,73,20,92.24,,month-to-month,,0
+CUST_20485,24,47,61.83,2900.9,month-to-month,Electronic Check,0
+CUST_20486,59,56,50.58,2848.9,month-to-month,Mailed Check,0
+CUST_20487,21,33,74.88,2466.16,Two Year,Bank Transfer,0
+CUST_20488,26,25,57.81,1439.69,month-to-month,Bank Transfer,0
+CUST_20489,42,2,43.21,86.21,Month-to-Month,Bank Transfer,0
+CUST_20490,21,36,79.0,2851.17,Month-to-Month,Mailed Check,0
+CUST_20491,29,6,102.48,614.85,Two Year,Bank Transfer,1
+CUST_20492,23,27,105.08,2850.53,Two Year,Electronic Check,0
+CUST_20493,62,43,52.7,2267.04,month-to-month,Electronic Check,0
+CUST_20494,71,60,62.28,3750.75,Month-to-Month,Bank Transfer,0
+CUST_20495,46,43,54.94,2354.55,month-to-month,Electronic Check,1
+CUST_20496,38,13,66.29,859.17,One Year,Credit Card,0
+CUST_20497,59,21,71.95,1517.84,One Year,Credit Card,0
+CUST_20498,33,8,121.51,968.77,Month-to-Month,Mailed Check,0
+CUST_20499,27,69,33.0,2276.99,One Year,Electronic Check,0
+CUST_20500,23,60,44.29,2668.35,month-to-month,Bank Transfer,0
+CUST_20501,51,69,37.55,2585.09,One Year,Electronic Check,0
+CUST_20502,45,17,73.64,1258.86,Month-to-Month,Electronic Check,0
+CUST_20503,69,66,44.62,2955.13,Month-to-Month,Bank Transfer,0
+CUST_20504,72,67,104.69,7009.51,One Year,Mailed Check,0
+CUST_20505,63,64,57.83,3701.68,Two Year,Electronic Check,0
+CUST_20506,56,70,56.73,,One Year,Mailed Check,0
+CUST_20507,33,56,101.04,5650.53,month-to-month,Mailed Check,0
+CUST_20508,60,58,70.46,4079.58,month-to-month,Bank Transfer,0
+CUST_20509,70,45,40.17,1822.4,Month-to-Month,Electronic Check,0
+CUST_20510,26,14,59.07,,One Year,Electronic Check,0
+CUST_20511,21,48,47.95,2302.21,Two Year,Mailed Check,0
+CUST_20512,42,32,72.55,2317.3,Two Year,Electronic Check,1
+CUST_20513,26,59,49.79,2931.63,One Year,Mailed Check,0
+CUST_20514,65,38,98.98,3755.33,Month-to-Month,Electronic Check,0
+CUST_20515,59,23,72.2,1677.6,One Year,Credit Card,0
+CUST_20516,42,23,103.68,2378.47,Two Year,Electronic Check,1
+CUST_20517,69,33,90.82,2997.9,Month-to-Month,Mailed Check,0
+CUST_20518,47,49,45.44,2214.09,One Year,Mailed Check,0
+CUST_20519,46,70,93.01,6502.87,Two Year,Credit Card,0
+CUST_20520,49,25,50.66,1238.41,Month-to-Month,Credit Card,0
+CUST_20521,61,4,66.99,278.48,month-to-month,Mailed Check,0
+CUST_20522,66,59,29.93,1748.75,Month-to-Month,Credit Card,0
+CUST_20523,23,69,18.0,1244.35,One Year,Mailed Check,1
+CUST_20524,60,49,53.54,2628.64,month-to-month,Electronic Check,0
+CUST_20525,20,48,106.36,5116.15,Month-to-Month,Credit Card,0
+CUST_20526,36,22,37.69,837.75,One Year,Bank Transfer,0
+CUST_20527,20,31,69.47,2152.73,One Year,Mailed Check,0
+CUST_20528,42,6,53.25,327.79,One Year,Electronic Check,0
+CUST_20529,32,65,72.24,4682.04,month-to-month,Credit Card,0
+CUST_20530,32,71,81.81,5811.3,Month-to-Month,Electronic Check,0
+CUST_20531,71,29,89.23,2596.02,month-to-month,Credit Card,1
+CUST_20532,64,70,24.26,1702.49,One Year,Mailed Check,0
+CUST_20533,32,32,80.16,2569.61,month-to-month,Bank Transfer,0
+CUST_20534,45,65,86.57,5608.65,One Year,Bank Transfer,1
+CUST_20535,22,41,92.48,3788.66,month-to-month,Mailed Check,0
+CUST_20536,39,34,100.49,3424.95,Two Year,Electronic Check,1
+CUST_20537,56,18,95.06,1722.04,Month-to-Month,Electronic Check,1
+CUST_20538,60,56,56.66,3161.56,Month-to-Month,Credit Card,0
+CUST_20539,48,5,82.34,416.79,Month-to-Month,Bank Transfer,0
+CUST_20540,70,52,18.0,935.5,month-to-month,Mailed Check,0
+CUST_20541,42,48,77.96,3750.02,One Year,Bank Transfer,0
+CUST_20542,33,21,23.18,480.04,month-to-month,Mailed Check,1
+CUST_20543,74,44,43.03,1904.33,One Year,Bank Transfer,0
+CUST_20544,19,23,95.22,2179.24,Two Year,Bank Transfer,0
+CUST_20545,47,42,86.23,3627.79,month-to-month,Electronic Check,0
+CUST_20546,64,54,130.43,7047.6,Month-to-Month,Mailed Check,1
+CUST_20547,55,26,94.91,2457.39,One Year,Mailed Check,1
+CUST_20548,41,25,83.83,2108.42,Month-to-Month,Mailed Check,0
+CUST_20549,20,37,79.61,2939.95,month-to-month,,0
+CUST_20550,34,54,19.73,1091.62,One Year,Mailed Check,0
+CUST_20551,67,19,18.0,347.15,One Year,Credit Card,1
+CUST_20552,43,25,86.29,2177.27,One Year,Electronic Check,0
+CUST_20553,53,56,45.44,2559.03,Month-to-Month,Credit Card,0
+CUST_20554,48,71,38.74,2747.87,Month-to-Month,Credit Card,0
+CUST_20555,59,41,20.17,842.9,One Year,,0
+CUST_20556,26,55,115.42,,Two Year,Mailed Check,0
+CUST_20557,63,69,99.07,6829.66,One Year,Mailed Check,1
+CUST_20558,44,39,18.0,681.45,Two Year,Electronic Check,0
+CUST_20559,41,34,70.28,2402.39,One Year,Bank Transfer,0
+CUST_20560,19,69,73.82,5092.74,month-to-month,Electronic Check,0
+CUST_20561,43,35,101.66,3556.03,Month-to-Month,Mailed Check,0
+CUST_20562,24,30,74.08,2228.04,Month-to-Month,Electronic Check,0
+CUST_20563,51,52,80.71,4194.1,Month-to-Month,Bank Transfer,0
+CUST_20564,46,64,106.75,6836.59,One Year,Credit Card,1
+CUST_20565,34,31,70.4,2165.48,One Year,Bank Transfer,1
+CUST_20566,67,55,93.55,5141.85,month-to-month,Credit Card,1
+CUST_20567,49,14,44.22,628.58,month-to-month,Electronic Check,0
+CUST_20568,59,25,77.12,1934.03,Month-to-Month,Bank Transfer,1
+CUST_20569,29,15,50.59,777.72,Two Year,Electronic Check,1
+CUST_20570,40,18,64.54,1149.63,Month-to-Month,Credit Card,1
+CUST_20571,33,8,55.86,436.23,One Year,Credit Card,1
+CUST_20572,49,14,22.24,296.28,Two Year,Credit Card,0
+CUST_20573,45,25,106.11,2656.29,Two Year,Mailed Check,0
+CUST_20574,37,1,86.55,93.02,One Year,Credit Card,0
+CUST_20575,23,68,77.91,5287.84,Month-to-Month,Electronic Check,0
+CUST_20576,19,68,76.37,5200.66,month-to-month,Electronic Check,0
+CUST_20577,31,32,65.18,2065.5,One Year,Credit Card,1
+CUST_20578,66,7,95.58,664.57,Two Year,Credit Card,0
+CUST_20579,41,35,112.19,3904.59,Month-to-Month,Bank Transfer,0
+CUST_20580,46,66,81.69,5385.19,Month-to-Month,Bank Transfer,0
+CUST_20581,24,38,80.95,3083.12,Month-to-Month,Credit Card,0
+CUST_20582,23,58,81.02,4688.5,Month-to-Month,Bank Transfer,1
+CUST_20583,21,70,75.18,5269.2,Month-to-Month,Electronic Check,0
+CUST_20584,59,52,73.8,3838.73,Month-to-Month,Electronic Check,0
+CUST_20585,30,60,68.32,4094.57,One Year,Credit Card,0
+CUST_20586,44,19,52.67,990.98,month-to-month,Bank Transfer,0
+CUST_20587,50,14,75.62,1064.89,Two Year,Bank Transfer,0
+CUST_20588,41,54,85.17,4578.63,Month-to-Month,Electronic Check,0
+CUST_20589,28,68,30.64,2079.89,Month-to-Month,Electronic Check,0
+CUST_20590,53,68,71.75,4874.09,One Year,Bank Transfer,1
+CUST_20591,74,24,81.45,1960.41,Month-to-Month,Mailed Check,1
+CUST_20592,58,56,63.77,3571.11,month-to-month,Mailed Check,0
+CUST_20593,65,39,51.23,1994.9,month-to-month,Bank Transfer,0
+CUST_20594,51,9,85.44,778.26,Two Year,Mailed Check,1
+CUST_20595,18,32,91.36,2907.09,Month-to-Month,Mailed Check,1
+CUST_20596,49,47,81.58,3828.31,month-to-month,Credit Card,1
+CUST_20597,21,43,50.95,2197.15,Two Year,Mailed Check,0
+CUST_20598,42,3,67.07,208.79,One Year,Bank Transfer,0
+CUST_20599,72,70,44.62,3119.16,Two Year,Electronic Check,0
+CUST_20600,56,52,28.12,1469.16,month-to-month,Bank Transfer,0
+CUST_20601,47,47,104.2,4882.34,One Year,Credit Card,1
+CUST_20602,49,56,80.83,4510.24,Two Year,Mailed Check,1
+CUST_20603,42,28,96.87,2704.22,One Year,Mailed Check,1
+CUST_20604,27,16,63.47,1015.99,One Year,Bank Transfer,1
+CUST_20605,49,8,93.09,744.12,month-to-month,Credit Card,0
+CUST_20606,31,3,81.63,243.92,month-to-month,Bank Transfer,0
+CUST_20607,53,34,42.84,1464.66,Two Year,Bank Transfer,0
+CUST_20608,62,68,47.24,3204.34,Month-to-Month,Credit Card,0
+CUST_20609,65,52,18.0,941.63,One Year,Bank Transfer,0
+CUST_20610,73,48,44.5,2142.43,One Year,Electronic Check,0
+CUST_20611,20,50,58.76,2936.72,Month-to-Month,Mailed Check,0
+CUST_20612,35,4,109.36,434.0,One Year,Electronic Check,0
+CUST_20613,68,71,91.4,6500.91,month-to-month,Mailed Check,0
+CUST_20614,40,5,39.34,209.38,month-to-month,Credit Card,0
+CUST_20615,48,67,78.78,5275.28,Two Year,Credit Card,0
+CUST_20616,54,6,50.54,300.59,Two Year,Bank Transfer,0
+CUST_20617,40,52,85.64,4468.41,Month-to-Month,Bank Transfer,0
+CUST_20618,51,40,75.54,2989.31,month-to-month,Electronic Check,0
+CUST_20619,69,43,50.26,2160.71,Two Year,Bank Transfer,0
+CUST_20620,58,9,93.1,845.76,Two Year,Mailed Check,0
+CUST_20621,56,2,57.36,115.65,Two Year,Credit Card,1
+CUST_20622,46,21,34.16,715.62,Two Year,Credit Card,0
+CUST_20623,22,51,35.27,1798.4,month-to-month,Credit Card,0
+CUST_20624,62,18,59.05,1058.11,One Year,Credit Card,1
+CUST_20625,55,42,52.25,2210.29,month-to-month,Mailed Check,1
+CUST_20626,18,15,75.45,1130.35,Two Year,,1
+CUST_20627,30,23,54.72,1253.59,One Year,Mailed Check,0
+CUST_20628,44,8,59.95,482.86,Two Year,Bank Transfer,0
+CUST_20629,20,65,28.3,1844.15,Month-to-Month,Electronic Check,0
+CUST_20630,25,7,58.15,,One Year,Bank Transfer,0
+CUST_20631,55,29,75.45,2174.56,Two Year,Bank Transfer,0
+CUST_20632,62,67,94.49,6341.42,One Year,Bank Transfer,0
+CUST_20633,72,62,27.21,,Month-to-Month,Mailed Check,0
+CUST_20634,67,67,118.48,7946.51,month-to-month,Credit Card,1
+CUST_20635,30,25,67.39,1675.82,month-to-month,Mailed Check,0
+CUST_20636,52,16,71.69,1142.19,One Year,Bank Transfer,0
+CUST_20637,21,54,54.4,2920.0,Two Year,Bank Transfer,0
+CUST_20638,50,45,98.28,4421.06,Two Year,Credit Card,0
+CUST_20639,45,50,38.03,1896.96,One Year,Bank Transfer,0
+CUST_20640,61,25,28.91,724.73,Month-to-Month,Credit Card,0
+CUST_20641,25,29,64.26,1877.4,Month-to-Month,Bank Transfer,0
+CUST_20642,60,43,56.15,2431.62,Two Year,Mailed Check,0
+CUST_20643,20,69,82.88,5712.92,One Year,Credit Card,0
+CUST_20644,27,20,86.6,1717.12,month-to-month,,1
+CUST_20645,23,3,64.27,177.12,Month-to-Month,Bank Transfer,0
+CUST_20646,44,26,47.49,1216.39,Two Year,Electronic Check,1
+CUST_20647,20,32,63.74,2035.81,One Year,Credit Card,0
+CUST_20648,40,24,84.6,2022.43,month-to-month,Credit Card,0
+CUST_20649,65,23,95.75,2202.66,Month-to-Month,Electronic Check,1
+CUST_20650,45,23,63.85,1461.67,Two Year,Mailed Check,1
+CUST_20651,64,53,48.3,2567.91,One Year,Mailed Check,0
+CUST_20652,32,63,48.5,3067.47,month-to-month,Bank Transfer,1
+CUST_20653,70,8,18.69,155.36,Two Year,Bank Transfer,1
+CUST_20654,28,58,65.23,3797.85,Month-to-Month,Electronic Check,0
+CUST_20655,72,8,40.79,323.61,Month-to-Month,Mailed Check,0
+CUST_20656,21,41,69.18,2843.06,Two Year,Bank Transfer,0
+CUST_20657,48,71,65.29,4631.0,One Year,Electronic Check,0
+CUST_20658,72,29,23.67,683.95,Month-to-Month,Electronic Check,0
+CUST_20659,54,4,62.07,243.28,One Year,Mailed Check,0
+CUST_20660,59,69,70.36,4859.5,month-to-month,Electronic Check,0
+CUST_20661,36,19,48.14,918.24,Month-to-Month,Mailed Check,1
+CUST_20662,55,30,35.2,1050.29,One Year,Mailed Check,0
+CUST_20663,63,21,106.12,2228.92,Month-to-Month,Credit Card,1
+CUST_20664,36,5,29.91,171.43,Two Year,,0
+CUST_20665,65,46,82.99,3815.01,Two Year,Bank Transfer,0
+CUST_20666,74,30,89.51,2695.89,Two Year,Credit Card,0
+CUST_20667,20,14,18.0,261.05,month-to-month,Bank Transfer,0
+CUST_20668,51,43,18.6,806.6,Month-to-Month,Credit Card,0
+CUST_20669,38,24,77.28,1873.38,One Year,Credit Card,0
+CUST_20670,27,39,64.26,2504.34,month-to-month,Electronic Check,0
+CUST_20671,41,17,32.39,,month-to-month,Credit Card,1
+CUST_20672,58,32,18.0,583.14,month-to-month,Electronic Check,0
+CUST_20673,31,27,65.63,1768.03,One Year,Mailed Check,0
+CUST_20674,56,11,74.61,830.59,One Year,Credit Card,1
+CUST_20675,49,37,24.82,914.78,Two Year,Electronic Check,0
+CUST_20676,34,68,32.27,2194.46,month-to-month,Credit Card,0
+CUST_20677,56,31,30.64,952.32,Two Year,Bank Transfer,0
+CUST_20678,41,7,72.65,487.54,One Year,Electronic Check,0
+CUST_20679,26,57,40.68,2314.23,month-to-month,Mailed Check,0
+CUST_20680,32,21,71.06,1505.89,month-to-month,Electronic Check,0
+CUST_20681,71,71,87.02,6176.41,Month-to-Month,Mailed Check,0
+CUST_20682,71,3,116.44,357.98,One Year,Mailed Check,0
+CUST_20683,66,20,89.96,1811.3,Two Year,Credit Card,0
+CUST_20684,37,69,63.73,4381.41,month-to-month,Credit Card,0
+CUST_20685,44,64,75.83,4856.32,month-to-month,Credit Card,0
+CUST_20686,59,54,127.51,6903.7,Month-to-Month,Credit Card,0
+CUST_20687,38,44,90.63,3991.07,Month-to-Month,Bank Transfer,1
+CUST_20688,32,38,68.18,2580.52,Two Year,Mailed Check,0
+CUST_20689,73,39,41.48,1612.24,month-to-month,Electronic Check,0
+CUST_20690,60,51,78.64,4001.92,month-to-month,Mailed Check,0
+CUST_20691,62,17,58.5,1006.89,Two Year,,0
+CUST_20692,24,18,60.69,1086.73,Two Year,Electronic Check,0
+CUST_20693,47,58,80.98,4697.49,month-to-month,Bank Transfer,0
+CUST_20694,60,3,78.51,232.12,One Year,Bank Transfer,0
+CUST_20695,40,22,78.72,1745.11,Two Year,Bank Transfer,0
+CUST_20696,21,12,62.74,763.71,One Year,Mailed Check,0
+CUST_20697,26,3,45.57,,Month-to-Month,Credit Card,0
+CUST_20698,55,3,54.67,171.97,Two Year,Bank Transfer,0
+CUST_20699,65,58,54.79,3182.32,One Year,Mailed Check,0
+CUST_20700,24,52,18.0,935.54,month-to-month,Credit Card,0
+CUST_20701,57,26,48.46,1266.17,month-to-month,Credit Card,0
+CUST_20702,71,38,43.14,1621.57,Two Year,Bank Transfer,0
+CUST_20703,23,34,18.0,,Two Year,Credit Card,0
+CUST_20704,58,16,92.31,1487.15,Month-to-Month,Bank Transfer,0
+CUST_20705,42,34,52.98,1809.88,Month-to-Month,Electronic Check,0
+CUST_20706,30,5,39.24,187.79,month-to-month,,0
+CUST_20707,24,40,111.18,4447.19,Month-to-Month,Electronic Check,1
+CUST_20708,23,55,64.43,3546.51,One Year,Electronic Check,0
+CUST_20709,36,7,111.51,786.6,Two Year,Electronic Check,1
+CUST_20710,26,2,60.72,121.38,Two Year,Credit Card,0
+CUST_20711,61,22,33.25,740.23,One Year,Electronic Check,0
+CUST_20712,63,20,29.69,596.5,month-to-month,Credit Card,0
+CUST_20713,46,10,49.08,491.24,Two Year,Credit Card,0
+CUST_20714,65,33,28.65,944.64,Two Year,Mailed Check,0
+CUST_20715,39,16,92.69,1493.49,Two Year,Bank Transfer,1
+CUST_20716,60,5,74.98,385.32,month-to-month,Credit Card,1
+CUST_20717,62,65,30.43,1993.84,Two Year,Credit Card,0
+CUST_20718,57,4,120.3,486.39,month-to-month,Mailed Check,0
+CUST_20719,56,14,59.27,832.25,Month-to-Month,Mailed Check,1
+CUST_20720,59,41,89.42,3667.86,Two Year,Bank Transfer,0
+CUST_20721,72,10,72.86,,month-to-month,Electronic Check,0
+CUST_20722,52,18,37.58,681.53,One Year,Mailed Check,0
+CUST_20723,74,28,37.86,1062.39,month-to-month,Electronic Check,0
+CUST_20724,34,60,68.53,4103.86,Two Year,,0
+CUST_20725,47,16,86.04,1381.51,Two Year,Credit Card,0
+CUST_20726,34,37,77.93,2883.56,One Year,Credit Card,0
+CUST_20727,55,30,76.29,2281.56,month-to-month,Credit Card,1
+CUST_20728,57,42,43.93,1846.34,month-to-month,Electronic Check,0
+CUST_20729,59,12,43.16,524.97,Two Year,Bank Transfer,0
+CUST_20730,58,34,54.91,1875.7,month-to-month,Mailed Check,0
+CUST_20731,26,49,70.53,3455.12,month-to-month,Electronic Check,0
+CUST_20732,26,5,68.22,338.54,Month-to-Month,Mailed Check,1
+CUST_20733,40,49,103.5,5071.07,Month-to-Month,,0
+CUST_20734,69,50,94.49,4726.57,Month-to-Month,Credit Card,0
+CUST_20735,63,46,71.8,3307.94,Month-to-Month,Electronic Check,0
+CUST_20736,60,44,57.82,2529.6,Month-to-Month,Credit Card,0
+CUST_20737,56,22,30.29,661.65,One Year,Credit Card,0
+CUST_20738,56,28,101.68,2833.87,month-to-month,Bank Transfer,0
+CUST_20739,63,64,80.95,5189.66,One Year,Bank Transfer,1
+CUST_20740,34,14,85.86,1193.57,Two Year,Credit Card,0
+CUST_20741,70,22,77.58,1704.68,One Year,Credit Card,1
+CUST_20742,35,41,89.4,3668.9,Month-to-Month,Mailed Check,0
+CUST_20743,40,55,57.37,3164.96,Month-to-Month,Credit Card,1
+CUST_20744,33,32,49.18,1554.57,One Year,Electronic Check,0
+CUST_20745,36,44,37.79,1636.99,Month-to-Month,Credit Card,0
+CUST_20746,55,64,23.44,1478.55,One Year,Credit Card,0
+CUST_20747,66,54,57.78,3116.48,Two Year,Credit Card,0
+CUST_20748,20,48,115.3,5532.45,month-to-month,Credit Card,0
+CUST_20749,20,52,45.66,2372.18,Two Year,Mailed Check,0
+CUST_20750,49,60,82.99,4948.67,Two Year,Bank Transfer,0
+CUST_20751,68,14,59.62,842.46,month-to-month,Mailed Check,0
+CUST_20752,32,61,18.0,1098.33,Month-to-Month,Bank Transfer,0
+CUST_20753,24,47,76.72,3607.82,Two Year,Bank Transfer,0
+CUST_20754,58,4,27.72,103.3,Month-to-Month,Mailed Check,0
+CUST_20755,23,36,61.5,2204.19,One Year,Mailed Check,0
+CUST_20756,52,69,85.63,5908.65,Month-to-Month,Mailed Check,0
+CUST_20757,49,59,57.46,3396.72,month-to-month,Electronic Check,0
+CUST_20758,22,44,38.6,1690.66,One Year,Electronic Check,1
+CUST_20759,24,20,65.93,1308.42,Month-to-Month,Bank Transfer,0
+CUST_20760,38,18,63.41,1135.01,month-to-month,Mailed Check,0
+CUST_20761,36,28,67.43,1885.82,month-to-month,Mailed Check,0
+CUST_20762,20,35,115.15,,month-to-month,Bank Transfer,0
+CUST_20763,73,21,60.48,1269.95,One Year,Electronic Check,0
+CUST_20764,41,10,91.7,908.6,Month-to-Month,Mailed Check,0
+CUST_20765,41,31,68.21,2095.47,One Year,Bank Transfer,0
+CUST_20766,63,41,35.04,1436.79,One Year,Credit Card,1
+CUST_20767,55,60,57.5,3459.9,Month-to-Month,Electronic Check,0
+CUST_20768,70,27,79.93,2140.53,One Year,,1
+CUST_20769,18,40,68.03,2721.7,Two Year,Electronic Check,1
+CUST_20770,24,46,65.6,3011.23,One Year,Bank Transfer,0
+CUST_20771,57,24,62.48,,Two Year,Mailed Check,1
+CUST_20772,47,38,82.47,3127.49,month-to-month,Electronic Check,1
+CUST_20773,51,41,43.81,1805.02,One Year,Mailed Check,0
+CUST_20774,69,11,87.04,953.64,One Year,Mailed Check,0
+CUST_20775,36,12,74.46,899.36,Month-to-Month,Credit Card,0
+CUST_20776,18,24,81.66,1974.02,month-to-month,Electronic Check,0
+CUST_20777,19,7,81.21,573.86,One Year,Credit Card,0
+CUST_20778,28,25,75.9,1884.21,month-to-month,Electronic Check,0
+CUST_20779,40,19,87.67,1650.2,One Year,Electronic Check,0
+CUST_20780,20,38,84.2,3203.77,month-to-month,Bank Transfer,0
+CUST_20781,56,25,50.42,1255.0,month-to-month,Credit Card,0
+CUST_20782,30,25,39.15,970.69,Two Year,Electronic Check,1
+CUST_20783,51,26,55.78,1438.13,Two Year,,0
+CUST_20784,33,6,26.75,174.64,Two Year,Electronic Check,0
+CUST_20785,60,68,31.37,2123.87,One Year,Bank Transfer,0
+CUST_20786,25,31,62.12,1908.93,Two Year,Bank Transfer,0
+CUST_20787,19,37,74.33,,Two Year,Bank Transfer,0
+CUST_20788,68,53,55.07,2911.12,Two Year,Bank Transfer,0
+CUST_20789,63,17,63.18,1068.2,month-to-month,Bank Transfer,0
+CUST_20790,71,28,71.3,1986.41,Two Year,Credit Card,0
+CUST_20791,22,40,69.47,2772.27,One Year,Bank Transfer,0
+CUST_20792,60,21,39.52,832.95,month-to-month,Mailed Check,0
+CUST_20793,57,46,54.5,2517.57,One Year,Mailed Check,0
+CUST_20794,19,20,58.97,1184.26,month-to-month,Electronic Check,0
+CUST_20795,23,15,69.18,1040.34,Month-to-Month,Mailed Check,0
+CUST_20796,21,23,55.42,1291.89,month-to-month,Credit Card,0
+CUST_20797,46,68,33.76,2299.07,Month-to-Month,Credit Card,0
+CUST_20798,68,60,41.43,2475.04,month-to-month,Bank Transfer,0
+CUST_20799,20,39,111.25,4324.47,Month-to-Month,Bank Transfer,0
+CUST_20800,45,13,66.52,874.61,Month-to-Month,Credit Card,0
+CUST_20801,69,3,77.93,231.1,Two Year,Mailed Check,0
+CUST_20802,32,7,77.89,547.93,month-to-month,Mailed Check,0
+CUST_20803,30,39,86.69,3377.96,Two Year,Mailed Check,1
+CUST_20804,74,25,98.48,2467.96,month-to-month,Mailed Check,1
+CUST_20805,22,28,76.21,2126.53,One Year,Electronic Check,0
+CUST_20806,41,55,87.48,4824.08,Two Year,Electronic Check,0
+CUST_20807,31,50,51.8,2592.01,Month-to-Month,Electronic Check,0
+CUST_20808,36,69,84.82,5851.92,Two Year,Bank Transfer,0
+CUST_20809,54,24,34.32,828.53,One Year,Electronic Check,0
+CUST_20810,22,42,83.18,3505.42,Month-to-Month,Electronic Check,0
+CUST_20811,43,25,40.15,991.5,Two Year,Electronic Check,0
+CUST_20812,40,64,83.71,5361.45,One Year,Electronic Check,0
+CUST_20813,58,53,89.11,4725.2,One Year,Credit Card,0
+CUST_20814,25,26,52.94,1391.45,month-to-month,Mailed Check,0
+CUST_20815,60,57,116.58,6641.41,One Year,Electronic Check,1
+CUST_20816,20,8,132.46,1054.34,Month-to-Month,Bank Transfer,1
+CUST_20817,37,42,90.93,3812.6,Two Year,Credit Card,0
+CUST_20818,37,17,77.37,1333.84,Two Year,Mailed Check,0
+CUST_20819,22,43,87.89,3786.29,month-to-month,Bank Transfer,1
+CUST_20820,61,12,131.47,1588.55,One Year,Credit Card,0
+CUST_20821,66,26,65.08,1689.71,One Year,Electronic Check,1
+CUST_20822,43,22,92.9,2033.35,One Year,Bank Transfer,1
+CUST_20823,34,7,71.5,503.09,One Year,Bank Transfer,0
+CUST_20824,19,26,37.98,997.43,Month-to-Month,Electronic Check,0
+CUST_20825,69,21,18.0,381.25,Two Year,Credit Card,0
+CUST_20826,20,64,32.76,,Month-to-Month,Credit Card,0
+CUST_20827,27,61,38.83,,Two Year,Credit Card,0
+CUST_20828,55,69,69.05,4770.89,Two Year,Electronic Check,0
+CUST_20829,19,40,54.56,2191.87,Two Year,Credit Card,1
+CUST_20830,42,60,41.5,2494.11,Month-to-Month,Credit Card,1
+CUST_20831,38,38,59.39,2259.31,Month-to-Month,Mailed Check,0
+CUST_20832,35,17,130.87,2230.08,One Year,Bank Transfer,0
+CUST_20833,66,65,77.73,5042.84,Two Year,Electronic Check,0
+CUST_20834,71,52,88.03,4573.39,One Year,Electronic Check,0
+CUST_20835,39,12,53.66,640.19,One Year,Bank Transfer,1
+CUST_20836,51,65,46.08,2992.96,One Year,Electronic Check,0
+CUST_20837,59,45,33.07,1496.27,month-to-month,,0
+CUST_20838,62,30,83.38,2517.27,month-to-month,Electronic Check,0
+CUST_20839,54,37,94.94,3523.54,Month-to-Month,Bank Transfer,0
+CUST_20840,56,35,59.71,2089.15,Month-to-Month,Credit Card,1
+CUST_20841,47,38,71.31,2711.99,month-to-month,Electronic Check,1
+CUST_20842,50,41,102.33,4200.77,Month-to-Month,Credit Card,0
+CUST_20843,23,5,92.18,451.6,Two Year,Mailed Check,1
+CUST_20844,30,35,93.0,3258.09,Two Year,Electronic Check,1
+CUST_20845,37,65,105.09,6831.13,month-to-month,Mailed Check,0
+CUST_20846,51,45,65.01,2922.52,month-to-month,Mailed Check,0
+CUST_20847,30,15,18.65,272.15,month-to-month,Credit Card,0
+CUST_20848,66,71,139.51,9896.02,One Year,Electronic Check,0
+CUST_20849,59,13,72.54,942.18,month-to-month,Credit Card,1
+CUST_20850,39,55,75.8,,month-to-month,Mailed Check,0
+CUST_20851,38,50,93.52,,Month-to-Month,Electronic Check,0
+CUST_20852,72,19,45.73,885.55,Month-to-Month,Electronic Check,0
+CUST_20853,31,61,57.16,3497.42,One Year,Bank Transfer,1
+CUST_20854,53,57,64.66,3687.96,month-to-month,Credit Card,0
+CUST_20855,22,69,70.67,4874.37,Two Year,,1
+CUST_20856,70,54,58.05,3128.36,Month-to-Month,Electronic Check,0
+CUST_20857,37,7,78.34,538.92,One Year,Electronic Check,0
+CUST_20858,73,68,131.39,8926.74,Two Year,Mailed Check,0
+CUST_20859,74,25,38.57,972.83,Month-to-Month,Bank Transfer,0
+CUST_20860,59,1,93.5,,month-to-month,Electronic Check,0
+CUST_20861,57,68,68.64,4674.61,month-to-month,Mailed Check,1
+CUST_20862,29,48,61.21,2935.92,Two Year,Credit Card,0
+CUST_20863,64,16,28.76,454.41,Month-to-Month,Electronic Check,0
+CUST_20864,57,69,39.01,2692.76,Month-to-Month,Electronic Check,0
+CUST_20865,46,61,51.33,3153.34,Month-to-Month,Mailed Check,0
+CUST_20866,52,12,49.21,566.84,Month-to-Month,Credit Card,0
+CUST_20867,72,45,79.7,3589.76,One Year,Electronic Check,0
+CUST_20868,67,7,81.12,578.72,month-to-month,Mailed Check,0
+CUST_20869,55,59,35.57,2099.58,month-to-month,Electronic Check,0
+CUST_20870,68,51,18.0,920.54,Month-to-Month,Mailed Check,0
+CUST_20871,29,35,68.32,2382.84,One Year,Electronic Check,0
+CUST_20872,64,40,77.13,3097.23,Month-to-Month,Mailed Check,0
+CUST_20873,29,27,86.51,2344.06,Month-to-Month,Bank Transfer,0
+CUST_20874,37,60,34.79,2083.21,Two Year,Bank Transfer,0
+CUST_20875,43,1,70.48,65.02,One Year,Bank Transfer,1
+CUST_20876,50,15,66.07,995.25,month-to-month,Mailed Check,0
+CUST_20877,58,48,34.76,1655.62,Month-to-Month,Bank Transfer,0
+CUST_20878,55,24,68.52,1653.09,Month-to-Month,Bank Transfer,0
+CUST_20879,45,43,88.56,3817.37,Two Year,Mailed Check,0
+CUST_20880,48,49,68.4,3361.2,Two Year,Credit Card,0
+CUST_20881,46,27,91.37,2460.96,month-to-month,Bank Transfer,0
+CUST_20882,67,5,25.29,131.99,One Year,Bank Transfer,0
+CUST_20883,40,67,64.59,4328.01,Month-to-Month,Bank Transfer,0
+CUST_20884,28,44,64.95,2852.88,One Year,Credit Card,0
+CUST_20885,35,31,65.15,2014.27,Month-to-Month,Electronic Check,0
+CUST_20886,23,10,70.98,706.46,Month-to-Month,Bank Transfer,0
+CUST_20887,39,50,57.63,2878.39,One Year,Electronic Check,0
+CUST_20888,22,29,58.72,1696.71,month-to-month,Bank Transfer,0
+CUST_20889,23,35,63.73,2238.97,Month-to-Month,Credit Card,0
+CUST_20890,67,42,30.16,1247.26,One Year,Mailed Check,0
+CUST_20891,47,22,74.53,1636.47,Two Year,Bank Transfer,1
+CUST_20892,59,3,86.2,,Two Year,Mailed Check,0
+CUST_20893,70,26,72.08,1886.31,Two Year,Bank Transfer,0
+CUST_20894,56,3,61.97,165.42,Month-to-Month,Bank Transfer,0
+CUST_20895,40,51,23.53,1207.81,One Year,Mailed Check,0
+CUST_20896,63,50,61.87,3092.25,Month-to-Month,Mailed Check,1
+CUST_20897,64,64,78.91,5052.43,month-to-month,Credit Card,0
+CUST_20898,28,3,46.33,142.26,month-to-month,Electronic Check,0
+CUST_20899,19,29,66.47,1938.43,Month-to-Month,Electronic Check,0
+CUST_20900,31,22,104.07,2285.82,Two Year,Mailed Check,0
+CUST_20901,26,63,63.99,4040.21,Two Year,Mailed Check,1
+CUST_20902,44,51,57.14,2923.33,One Year,Mailed Check,0
+CUST_20903,34,53,95.39,,One Year,Credit Card,0
+CUST_20904,18,57,86.09,4898.49,One Year,Mailed Check,0
+CUST_20905,35,6,108.77,664.15,Month-to-Month,Electronic Check,0
+CUST_20906,38,43,105.31,4533.5,month-to-month,Bank Transfer,0
+CUST_20907,20,23,32.81,749.84,Month-to-Month,,0
+CUST_20908,71,35,18.0,645.53,month-to-month,Credit Card,0
+CUST_20909,38,49,81.32,3988.34,Month-to-Month,Bank Transfer,0
+CUST_20910,71,61,100.28,6111.29,Two Year,Electronic Check,0
+CUST_20911,56,10,123.12,1231.97,One Year,Electronic Check,1
+CUST_20912,48,47,39.75,1854.76,month-to-month,Electronic Check,1
+CUST_20913,67,60,51.88,3115.62,Month-to-Month,Electronic Check,0
+CUST_20914,44,52,65.83,3426.03,month-to-month,Electronic Check,0
+CUST_20915,69,48,54.46,2614.43,Two Year,Bank Transfer,0
+CUST_20916,42,5,81.19,409.41,Two Year,Electronic Check,1
+CUST_20917,39,60,48.98,2949.73,month-to-month,Electronic Check,0
+CUST_20918,56,37,105.41,3888.31,Two Year,Mailed Check,0
+CUST_20919,70,35,82.09,2863.69,month-to-month,Credit Card,0
+CUST_20920,28,9,32.6,302.52,Two Year,Bank Transfer,0
+CUST_20921,50,61,62.94,3839.27,Two Year,Electronic Check,0
+CUST_20922,37,47,53.94,2535.6,month-to-month,Electronic Check,0
+CUST_20923,31,20,53.58,1069.63,Month-to-Month,Bank Transfer,0
+CUST_20924,72,14,68.0,,month-to-month,Mailed Check,0
+CUST_20925,23,36,75.44,2706.83,Month-to-Month,Bank Transfer,0
+CUST_20926,24,15,29.48,437.68,month-to-month,Credit Card,0
+CUST_20927,45,7,65.22,442.85,One Year,Electronic Check,1
+CUST_20928,46,25,88.07,2203.35,One Year,Bank Transfer,0
+CUST_20929,24,32,34.74,1123.9,Month-to-Month,Mailed Check,0
+CUST_20930,59,10,79.63,796.66,Two Year,Credit Card,0
+CUST_20931,51,32,92.93,2975.46,Two Year,Credit Card,0
+CUST_20932,25,13,66.89,882.67,Two Year,Bank Transfer,0
+CUST_20933,41,49,33.59,1646.28,One Year,Credit Card,0
+CUST_20934,44,26,72.74,1897.77,Two Year,Bank Transfer,0
+CUST_20935,32,63,81.46,5121.64,One Year,Electronic Check,0
+CUST_20936,39,22,102.81,2270.69,month-to-month,Bank Transfer,1
+CUST_20937,57,69,37.8,2610.96,Month-to-Month,Mailed Check,0
+CUST_20938,33,20,79.19,1578.94,Two Year,Credit Card,1
+CUST_20939,72,67,44.79,3002.19,Two Year,Electronic Check,0
+CUST_20940,72,71,61.02,4327.08,Month-to-Month,Mailed Check,0
+CUST_20941,74,50,43.28,2150.29,Two Year,Credit Card,0
+CUST_20942,18,28,39.22,1100.19,month-to-month,Credit Card,0
+CUST_20943,59,36,76.22,2748.01,One Year,Bank Transfer,0
+CUST_20944,74,34,57.34,1950.29,Two Year,Mailed Check,1
+CUST_20945,69,43,60.24,2597.97,Two Year,Electronic Check,0
+CUST_20946,20,34,37.99,1287.02,Month-to-Month,Electronic Check,0
+CUST_20947,40,40,38.38,1534.61,Two Year,Bank Transfer,0
+CUST_20948,37,65,20.53,1322.63,Two Year,Credit Card,0
+CUST_20949,57,2,38.21,71.65,month-to-month,Electronic Check,1
+CUST_20950,31,59,74.39,4382.64,One Year,Bank Transfer,0
+CUST_20951,74,18,34.23,623.78,Month-to-Month,Mailed Check,0
+CUST_20952,23,60,54.62,3283.05,Two Year,Mailed Check,0
+CUST_20953,62,2,72.39,155.16,month-to-month,Credit Card,1
+CUST_20954,33,24,54.91,1305.86,month-to-month,Credit Card,0
+CUST_20955,29,27,97.44,2640.95,Two Year,Electronic Check,0
+CUST_20956,24,38,82.59,3126.24,Two Year,Electronic Check,0
+CUST_20957,54,35,59.38,2081.29,One Year,Mailed Check,1
+CUST_20958,30,4,80.71,315.64,month-to-month,Credit Card,1
+CUST_20959,31,21,32.1,663.26,Month-to-Month,,0
+CUST_20960,47,1,66.03,78.56,month-to-month,Mailed Check,1
+CUST_20961,39,63,36.63,2308.29,Month-to-Month,Mailed Check,0
+CUST_20962,64,30,20.73,626.51,Month-to-Month,Bank Transfer,0
+CUST_20963,61,48,61.93,2967.2,Month-to-Month,Electronic Check,0
+CUST_20964,46,49,57.88,2841.99,Month-to-Month,Bank Transfer,0
+CUST_20965,38,50,95.35,4769.85,Month-to-Month,Mailed Check,0
+CUST_20966,24,18,72.13,1289.74,Two Year,Electronic Check,0
+CUST_20967,32,48,71.04,3419.65,Two Year,Electronic Check,1
+CUST_20968,74,50,60.07,2983.76,One Year,Bank Transfer,0
+CUST_20969,37,64,73.94,4729.0,Two Year,Credit Card,0
+CUST_20970,33,32,91.22,,Month-to-Month,Mailed Check,0
+CUST_20971,61,36,102.35,3686.73,One Year,Credit Card,0
+CUST_20972,51,57,55.25,3153.51,One Year,Mailed Check,0
+CUST_20973,51,12,54.9,649.21,Month-to-Month,Bank Transfer,0
+CUST_20974,29,27,100.09,2694.06,month-to-month,Bank Transfer,0
+CUST_20975,58,3,65.82,189.09,One Year,Mailed Check,0
+CUST_20976,62,17,103.73,1771.38,month-to-month,Bank Transfer,0
+CUST_20977,61,1,64.67,65.57,One Year,Credit Card,0
+CUST_20978,65,51,88.04,4476.86,Month-to-Month,Bank Transfer,1
+CUST_20979,47,9,93.93,848.88,Month-to-Month,Electronic Check,0
+CUST_20980,21,2,63.34,,Two Year,Mailed Check,1
+CUST_20981,57,2,67.48,143.61,Two Year,Mailed Check,0
+CUST_20982,64,43,48.32,2074.2,One Year,Bank Transfer,1
+CUST_20983,31,29,79.66,2293.19,Month-to-Month,Electronic Check,1
+CUST_20984,56,36,43.95,1582.82,One Year,Credit Card,1
+CUST_20985,74,24,71.67,1712.07,One Year,Credit Card,0
+CUST_20986,21,65,59.19,3850.86,Two Year,Mailed Check,0
+CUST_20987,69,21,104.72,2195.7,Two Year,Electronic Check,0
+CUST_20988,50,22,49.5,1104.57,month-to-month,Electronic Check,0
+CUST_20989,64,44,71.62,3138.71,Month-to-Month,Bank Transfer,0
+CUST_20990,26,38,18.0,667.67,Month-to-Month,Credit Card,0
+CUST_20991,27,33,66.84,2202.0,One Year,Electronic Check,0
+CUST_20992,31,67,30.13,2011.98,Two Year,Electronic Check,1
+CUST_20993,69,3,89.2,263.75,Two Year,Mailed Check,0
+CUST_20994,74,3,115.7,341.09,month-to-month,Bank Transfer,1
+CUST_20995,33,1,44.04,35.67,Month-to-Month,Bank Transfer,0
+CUST_20996,23,57,80.75,4595.99,month-to-month,Electronic Check,0
+CUST_20997,51,71,53.17,3782.62,One Year,Bank Transfer,0
+CUST_20998,65,54,38.79,2110.6,month-to-month,Credit Card,1
+CUST_20999,47,39,84.21,3270.94,Two Year,Mailed Check,1
